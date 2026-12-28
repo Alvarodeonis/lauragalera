@@ -12,11 +12,15 @@ source: Energy-Storage.news · Global energy storage deployments will see 45% ye
 source: TaiyangNews · Global energy storage additions to hit 188 GW in 2026 | https://taiyangnews.info/storage/global-energy-storage-additions-188-gw-2026
 source: IEA · Batteries and Secure Energy Transitions | https://www.iea.org/reports/batteries-and-secure-energy-transitions
 source: El Periódico de la Energía · AleaSoft on battery storage in Spain | https://elperiodicodelaenergia.com/espana-triplica-la-potencia-instalada-en-baterias-en-2026-y-encara-el-reto-de-ejecutar-nuevos-proyectos
+source: ESS News · BNEF forecasts 209 GW of new batteries in 2027 (12.11.2026) | https://www.ess-news.com/2026/11/12/bnef-forecasts-209-gw-of-new-batteries-in-2027/
+source: Affaritaliani · Terna: 16 GWh awarded in the second MACSE storage auction (24.11.2026) | https://www.affaritaliani.it/notizie-aziende/terna-assegnati-16-gwh-di-capacita-di-accumulo-nella-seconda-asta-macse-per-il-2029.html
 faq: How much battery storage is installed worldwide? | Estimates vary by source. El Independiente, using IEA and BloombergNEF data, puts the total at roughly 428 GW by the end of 2026, compared with 43 GW in 2022. BloombergNEF's own count, which includes all storage types, was 307 GW at the end of 2025 plus about 188 GW added in 2026, close to 500 GW.
 faq: Which countries have the most battery storage? | China dominates, followed by the United States: together they accounted for about 70% of the storage added in 2025, according to BloombergNEF. In Europe, Germany and Italy lead, with around 17.5 GW and 9.2 GW respectively.
 faq: Why is battery storage growing so fast? | Battery prices have fallen sharply, solar and wind need flexibility to avoid curtailment and negative prices, and many markets now pay batteries for capacity, grid services and price arbitrage. Lithium iron phosphate (LFP) cells, now about 90% of the market, are cheaper and safer than earlier chemistries.
 faq: How much battery storage will there be by 2030? | The IEA projects around 1,200 GW of battery storage worldwide by 2030, roughly three times the level expected at the end of 2026.
 faq: What jobs does the battery storage boom create? | BESS system and integration engineers, grid connection and power electronics specialists, construction and commissioning managers, asset managers, and energy trading and structured finance profiles who can build revenue models for storage projects.
+faq: How much new battery storage will be built in 2027? | BloombergNEF forecasts 209 GW / 638 GWh of new energy storage worldwide in 2027, about 11% more than in 2026. By 2036, cumulative capacity could reach around 3 TW.
+faq: What is sodium-ion battery storage? | Sodium-ion batteries use sodium instead of lithium, which avoids exposure to lithium prices. Rising LFP material costs are increasing interest in them, but according to BloombergNEF their adoption is still limited by smaller industrial scale and cost competitiveness.
 image: /en/news/global-battery-storage-ten-times-2022/foto.jpg
 image_alt: Rows of battery containers at the Reid Gardner grid-scale battery energy storage system in Nevada
 image_credit: Sig. Chiocciola (Wikimedia Commons)
@@ -64,6 +68,28 @@ image_license: CC0 | http://creativecommons.org/publicdomain/zero/1.0/deed.en
   <li><strong>Supply concentration:</strong> most cells come from China, which exposes Western projects to trade policy and tariffs.</li>
   <li><strong>Safety and permitting:</strong> local opposition and fire-safety rules can slow projects, especially near towns.</li>
 </ul>
+
+<h2>What comes next: 2027 and beyond</h2>
+<p>BloombergNEF expects growth to continue, though at a slower pace. In its November outlook, reported by ESS News, it forecast <strong>209 GW / 638 GWh</strong> of new storage in 2027, an increase of about 11% on 2026. By 2036, cumulative capacity could reach around <strong>3 TW and 11 TWh</strong>, roughly ten times 2025 levels.</p>
+<ul>
+  <li><strong>China</strong> keeps installing at scale despite the end of the rule that tied storage to new renewables, and has set a <strong>300 GW storage target for 2030</strong>.</li>
+  <li><strong>The US</strong> continues to grow, helped by tax incentives and data-centre demand.</li>
+  <li><strong>India</strong> should exceed 6 GW of installations in 2026 thanks to tenders, up from a few hundred MW.</li>
+  <li><strong>Europe:</strong> beyond the UK, Germany and Italy, Bulgaria, Romania, Poland, France, Greece, the Netherlands and Ukraine are expected to reach GW scale. Spain, Chile and Japan are also accelerating.</li>
+  <li><strong>The Middle East</strong>, led by the UAE, is among the markets speeding up in 2027.</li>
+</ul>
+
+<h2>A case study: Italy's MACSE storage auctions</h2>
+<p>Italy shows how capacity auctions can unlock grid-scale storage. In its second MACSE auction, held by grid operator Terna in November 2026, Italy awarded <strong>16 GWh</strong> of lithium-ion storage for delivery in 2029, at a weighted average price of <strong>€11,382/MWh per year</strong>. That was about 12% below the first auction (10 GWh at €12,959/MWh per year) and far below the €27,000 reserve price. Around 43 GWh were bid, almost three times the requirement, and Enel Green Power won about 69% of the volume. Almost all the capacity is in southern Italy and the islands, where solar output is highest and the grid is most congested.</p>
+<blockquote class="key">Italy's two MACSE auctions have contracted <strong>26 GWh</strong> of grid batteries, while BloombergNEF expects <strong>209 GW</strong> of new storage worldwide in 2027 alone.</blockquote>
+<p>Long-term contracts like these turn storage from a merchant bet into an infrastructure asset with predictable revenue, which lowers financing costs and is one reason prices keep falling.</p>
+
+<h2>Technology: LFP today, sodium-ion on the horizon</h2>
+<p>LFP dominates stationary storage, but rising material costs for LFP are driving interest in <strong>sodium-ion</strong> batteries, which avoid lithium altogether. According to BloombergNEF, their adoption is still limited by smaller industrial scale and cost competitiveness. Meanwhile, Western governments are adding local-content rules, tariffs and cybersecurity requirements, especially in the EU, the US and Japan, which will shape who supplies the next wave of projects.</p>
+
+<h2>How a battery makes money: a simple example</h2>
+<p>Revenue models explain why investors are piling into storage. Take Italy's MACSE price as a reference. A <strong>1 GWh</strong> battery contracted at €11,382/MWh per year would earn around <strong>€11.4 million a year</strong> in capacity payments, regardless of how wholesale prices move. In merchant markets such as Spain or Germany, the same battery earns by charging when prices are low, often at midday when solar floods the grid, and selling in the evening peak, plus fees for frequency and balancing services. Contracted revenue is lower risk; merchant revenue can be higher but falls as more batteries compete for the same price spreads.</p>
+<p>Storage is also increasingly built alongside solar rather than on its own. According to BloombergNEF, by the end of 2025 there were <strong>69 GW / 196 GWh</strong> of storage paired with <strong>299 GW</strong> of solar. Co-location shares the grid connection, which in many markets is the scarcest resource of all.</p>
 
 <h2>What it means for energy companies and their teams</h2>
 <p>A market that grows tenfold in four years outruns its talent pool. Developers, utilities, independent power producers and EPC contractors are competing for the same profiles:</p>
