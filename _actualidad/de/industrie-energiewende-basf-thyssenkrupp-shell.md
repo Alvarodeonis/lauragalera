@@ -11,11 +11,14 @@ source: CORRECTIV · Deutschlands Industrie hinkt bei der Energiewende trotz Mil
 source: Markt und Mittelstand · Stahlgipfel: Warum Milliardenhilfen allein nicht reichen (17.11.2026) | https://www.marktundmittelstand.de/politik/stahlgipfel-salzgitter-gruener-stahl
 source: EMA Energiewelt · Industriestrompreis 2026: 5 Cent für die Industrie | https://ema-energiewelt.de/wissen/industriestrompreis-2026-eu-genehmigung-5-cent
 source: Notebookcheck · Grüner Stahl: Wasserstoff-Direktreduktion in Salzgitter in Betrieb | https://www.notebookcheck.com/Gruener-Stahl-kommt-in-Form-Wasserstoff-Hochofen-in-Salzgitter-in-Betrieb.778123.0.html
+source: VerkehrsRundschau · Wasserstoff in Deutschland 2026: Infrastruktur wächst, Kosten bremsen (EWI-Daten, 07.04.2026) | https://www.verkehrsrundschau.de/nachrichten/vermischtes/wasserstoff-in-deutschland-2026-infrastruktur-waechst-kosten-bremsen-3788416
 faq: Was ist grüner Stahl? | Grüner Stahl wird nicht im kohlebefeuerten Hochofen erzeugt, sondern meist per Direktreduktion mit Wasserstoff oder zunächst Erdgas und anschließend im Elektrolichtbogenofen. Bei Salzgitter soll das Verfahren den CO₂-Ausstoß des gesamten Prozesses um rund 85 % senken.
 faq: Wann geht die Direktreduktionsanlage von Thyssenkrupp in Duisburg in Betrieb? | Nach aktuellem Stand 2029, zwei Jahre später als geplant. Die Anlage kostet rund 3 Mrd. Euro, Bund und Land haben bis zu 2 Mrd. Euro Förderung zugesagt. Gründe für die Verschiebung sind Planungsschwierigkeiten und teurer, knapper grüner Wasserstoff.
 faq: Was ist der Industriestrompreis? | Ein staatlich geförderter Zielpreis von 5 Cent pro kWh für die Hälfte des förderfähigen Stromverbrauchs von Unternehmen aus 91 energieintensiven Branchen, gültig von 2026 bis 2028. Mindestens 50 % der Förderung müssen innerhalb von 48 Monaten in Dekarbonisierung investiert werden.
 faq: Wie viele Menschen arbeiten in der deutschen Stahlindustrie? | Rund 80.000 Menschen arbeiten direkt in der Stahlerzeugung, etwa 4 Millionen in stahlverarbeitenden Branchen, so die beim Stahlgipfel 2026 genannten Zahlen.
 faq: Welche Fachkräfte braucht die Industrie für die Energiewende? | Gefragt sind vor allem Projektleiter für Großanlagen, Verfahrensingenieure mit Erfahrung in Elektrifizierung und Wasserstoff, Elektroingenieure für Hochspannung und Netzanschluss, Energieeinkäufer mit PPA-Erfahrung sowie Inbetriebnahme- und Instandhaltungsleiter.
+faq: Wie viel Elektrolyseleistung gibt es in Deutschland? | Nach Angaben des EWI waren 2026 erst 0,181 GW Elektrolyse installiert, weitere 1,3 GW sind genehmigt oder im Bau. Das Ziel der Nationalen Wasserstoffstrategie liegt bei 10 GW bis 2030; selbst mit allen angekündigten Projekten wären es nur rund 8,7 GW.
+faq: Wie lang wird das Wasserstoff-Kernnetz? | Das Kernnetz soll bis 2037 rund 8.915 km umfassen. Etwa 60 % davon sind umgestellte Erdgasleitungen, rund 40 % Neubau.
 image: /de/aktuelles/industrie-energiewende-basf-thyssenkrupp-shell/foto.jpg
 image_alt: BASF-Werk in Ludwigshafen am Rheinufer mit Kraftwerksschornsteinen
 image_credit: thomas (Wikimedia Commons)
@@ -67,6 +70,49 @@ image_license: CC BY-SA 2.0 | https://creativecommons.org/licenses/by-sa/2.0
 
 <h2>Chemie: BASF und der Erdgas-Faktor</h2>
 <p>Bei BASF zeigt sich das Dilemma besonders deutlich. Der Konzern hat sein Klimabudget mehrfach angepasst: 2021 waren rund 400 Mio. Euro pro Jahr bis 2030 geplant, 2024 dann 600 Mio. Euro pro Jahr für vier Jahre, später rund 300 Mio. Euro pro Jahr bis 2029. Nach eigenen Angaben will BASF von 2026 bis 2029 bis zu 1,2 Mrd. Euro investieren. Eine Studie des Umweltbundesamts von 2023 geht davon aus, dass die Chemieindustrie bis 2050 zusätzliche Investitionen im dreistelligen Milliardenbereich braucht.</p>
+
+<h2>Wasserstoff: der Engpass hinter dem grünen Stahl</h2>
+<p>Grüner Stahl braucht grünen Wasserstoff, und genau hier hakt es. Nach Zahlen des Energiewirtschaftlichen Instituts an der Universität zu Köln (EWI), über die die VerkehrsRundschau im April 2026 berichtete, waren in Deutschland erst <strong>0,181 GW Elektrolyseleistung</strong> installiert. Weitere 1,3 GW sind genehmigt oder im Bau. Das Ziel der Nationalen Wasserstoffstrategie liegt bei <strong>10 GW bis 2030</strong>. Selbst wenn alle angekündigten Projekte umgesetzt würden, käme Deutschland laut EWI auf etwa 8,7 GW, das Ziel dürfte also verfehlt werden.</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Wasserstoff in Deutschland</th><th>Stand</th></tr></thead>
+  <tbody>
+    <tr><td>Installierte Elektrolyse</td><td>0,181 GW</td></tr>
+    <tr><td>Genehmigt oder im Bau</td><td>1,3 GW</td></tr>
+    <tr><td>Ziel 2030</td><td>10 GW</td></tr>
+    <tr><td>Möglich mit allen angekündigten Projekten</td><td>ca. 8,7 GW</td></tr>
+    <tr><td>Wasserstoff-Kernnetz bis 2037</td><td>8.915 km (rund 60 % umgestellte Gasleitungen)</td></tr>
+    <tr><td>Erwarteter Importanteil 2030</td><td>50–70 % des Bedarfs (Annahme der Bundesregierung 2024)</td></tr>
+  </tbody>
+</table></div>
+<p>Zum Vergleich: Allein die Direktreduktionsanlage von Thyssenkrupp in Duisburg soll im Vollbetrieb rund <strong>143.000 Tonnen Wasserstoff pro Jahr</strong> verbrauchen, etwa 390 Tonnen am Tag. Die erste 100-MW-Stufe des RWE-Elektrolyseurs in Lingen kann bei Volllast rund 5,6 Tonnen pro Stunde erzeugen. Die Lücke zwischen Bedarf der Industrie und heimischer Erzeugung ist also groß, und sie erklärt, warum die Stahlhersteller in der Übergangsphase Erdgas einsetzen und warum das Kernnetz und Importe so wichtig sind.</p>
+<blockquote class="key">Installiert sind <strong>0,181 GW</strong> Elektrolyse, das Ziel für 2030 liegt bei <strong>10 GW</strong>.</blockquote>
+
+<h2>Die Projekte, die bereits laufen</h2>
+<p>Trotz der Verzögerungen gibt es Fortschritte, die zeigen, wie die Transformation konkret aussieht:</p>
+<ul>
+  <li><strong>Salzgitter (SALCOS):</strong> Die erste Stufe mit Direktreduktion und Elektrolichtbogenofen soll im ersten Halbjahr 2027 starten.</li>
+  <li><strong>Energiepark Bad Lauchstädt:</strong> Ein 30-MW-Elektrolyseur wird seit Ende 2025 schrittweise in Betrieb genommen.</li>
+  <li><strong>RWE Lingen:</strong> 300 MW geplant, die erste 100-MW-Stufe wird in Betrieb genommen.</li>
+  <li><strong>RWE Gronau-Epe:</strong> Der erste kommerzielle Wasserstoffspeicher Deutschlands soll 2027 starten.</li>
+  <li><strong>Wasserstoff-Kernnetz:</strong> 8.915 km bis 2037, davon etwa 40 % Neubau.</li>
+</ul>
+<p>Jedes dieser Projekte ist eine Großbaustelle mit eigenem Bedarf an Projektleitern, Verfahrens- und Elektroingenieuren sowie Inbetriebnahmeteams, und viele davon laufen gleichzeitig.</p>
+
+<h2>Was 2027 entscheidend wird</h2>
+<p>Für die energieintensive Industrie wird 2027 ein Schlüsseljahr. Bis zum 31. März 2027 laufen die ersten Anträge für den Industriestrompreis, und die Unternehmen müssen festlegen, wie sie die verpflichtenden Investitionen in Dekarbonisierung umsetzen. Salzgitter soll die erste Stufe von SALCOS in Betrieb nehmen, und RWE will in Gronau-Epe den ersten kommerziellen Wasserstoffspeicher starten. Gleichzeitig entscheidet sich, ob Thyssenkrupp den neuen Zeitplan für Duisburg halten kann. Ob Deutschland seine Grundstoffindustrie im Land hält, hängt in den nächsten Jahren weniger von neuen Ankündigungen ab als von der Fähigkeit, die bereits beschlossenen Projekte zu bauen.</p>
+
+<h2>Rechenbeispiel: Was der Industriestrompreis einem Unternehmen bringt</h2>
+<p>Wie viel die Entlastung konkret ausmacht, lässt sich mit den veröffentlichten Parametern grob abschätzen. Ein Beispiel, ohne Anspruch auf Vollständigkeit, denn die genaue Berechnung hängt von den Förderbedingungen und vom tatsächlichen Verbrauch ab:</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Beispiel: Werk mit 100 GWh Stromverbrauch pro Jahr</th><th>Wert</th></tr></thead>
+  <tbody>
+    <tr><td>Förderfähiger Anteil (50 %)</td><td>50 GWh = 50.000 MWh</td></tr>
+    <tr><td>Differenz Referenzpreis 2026 zu Zielpreis</td><td>87,44 − 50 = 37,44 €/MWh</td></tr>
+    <tr><td>Rechnerische Entlastung</td><td>ca. 1,87 Mio. € pro Jahr</td></tr>
+    <tr><td>Davon mindestens in Dekarbonisierung zu investieren</td><td>ca. 0,94 Mio. € innerhalb von 48 Monaten</td></tr>
+  </tbody>
+</table></div>
+<p>Das Beispiel zeigt zweierlei. Erstens ist die Entlastung für ein mittelgroßes energieintensives Werk spürbar, aber sie ersetzt keine strukturell niedrigeren Energiepreise. Zweitens entsteht mit der Reinvestitionspflicht in vielen Unternehmen ein neues Investitionsprogramm, etwa für Wärmepumpen, Elektrodenkessel, PPAs oder Speicher, das geplant, ausgeschrieben und umgesetzt werden muss. Gerade mittelständische Unternehmen haben dafür oft keine eigenen Energie- und Projektteams und müssen diese Kompetenzen erst aufbauen.</p>
 
 <h2>Was das für Fach- und Führungskräfte bedeutet</h2>
 <p>Ob grüner Stahl, Elektrifizierung von Chemieprozessen oder Wasserstoff: Die Transformation der Grundstoffindustrie ist vor allem ein Umsetzungsproblem. Mit dem Industriestrompreis kommt eine Investitionspflicht in Dekarbonisierung hinzu, und Unternehmen brauchen Leute, die diese Projekte planen und bauen. Besonders gefragt sind:</p>

@@ -18,6 +18,7 @@ faq: How much offshore wind does the UK have? | Around 16 to 16.5 GW are operati
 faq: What is the UK's offshore wind target for 2030? | The government's Clean Power 2030 plan targets 43 to 50 GW of offshore wind by 2030. Forecasts of fully commissioned capacity by the end of 2030 are lower, around 37 GW, so the target will require faster build-out.
 faq: How many people work in UK offshore wind? | About 40,000 people work in the UK offshore wind sector according to The Crown Estate, a figure that could reach 94,000 by 2030.
 faq: What was the AR7 strike price for offshore wind? | In Allocation Round 7, fixed-bottom offshore wind cleared at £91.20/MWh in England and Wales and £89.49/MWh in Scotland, and floating wind at £216.46/MWh (2024 prices). AR7 awarded a record 8.4 GW.
+faq: How much of the UK's electricity comes from offshore wind? | Offshore wind supplied nearly a fifth of UK electricity in 2025, generating 52 TWh according to The Crown Estate, enough for about 15.5 million homes.
 image: /en/news/inch-cape-offshore-wind-first-power/foto.jpg
 image_alt: Yellow transition pieces for the Inch Cape offshore wind farm stored at the Port of Leith, Scotland
 image_credit: Drnoble (Wikimedia Commons)
@@ -71,6 +72,37 @@ image_license: CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0
 
 <h2>The global picture</h2>
 <p>According to RenewableUK, global operational offshore wind reached <strong>89.2 GW</strong> by early 2026, up from 82.5 GW a year earlier, and is on course to pass <strong>100 GW</strong> during the year. China and the UK accounted for <strong>84%</strong> of the capacity that went into operation in the previous 12 months. Beyond the North Sea, pipelines are growing in Taiwan, South Korea, Japan, Australia, the Baltic and the US East Coast, although US projects face political uncertainty.</p>
+
+<h2>Scotland's ambitions: ScotWind and 40 GW by 2040</h2>
+<p>Inch Cape is part of a much larger Scottish pipeline. According to Norton Rose Fulbright, Scotland has set a target of <strong>40 GW of offshore wind by 2040</strong>, up from an earlier 8 to 11 GW by 2030, and the ScotWind leasing round covers around <strong>30 GW</strong> in total. Many of those sites are in deep water and will need <strong>floating</strong> foundations. South of the border, the Crown Estate's Round 4 covers 8 GW across six projects, and Round 5 awarded 4.5 GW of floating wind across three projects in the Celtic Sea.</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Leasing round</th><th>Capacity</th></tr></thead>
+  <tbody>
+    <tr><td>ScotWind (Scotland)</td><td>about 30 GW</td></tr>
+    <tr><td>Crown Estate Round 4 (England and Wales)</td><td>8 GW, six projects</td></tr>
+    <tr><td>Crown Estate Round 5, Celtic Sea</td><td>4.5 GW of floating wind, three projects</td></tr>
+  </tbody>
+</table></div>
+<p>The Climate Change Committee's scenarios suggest the UK may need at least <strong>75 GW</strong> of offshore wind in the longer term. Whether that happens depends on auction design and grid capacity, and on how quickly floating wind costs come down: AR7 cleared floating projects at more than double the price of fixed-bottom ones.</p>
+<blockquote class="key">The UK offshore wind pipeline is above <strong>90 GW</strong>, more than five times the capacity operating today.</blockquote>
+
+<h2>The supply chain opportunity</h2>
+<p>The Crown Estate counts around <strong>2,000 companies</strong> in the UK offshore wind supply chain, which it estimates will add <strong>£18.2bn</strong> to the economy over the next decade. Ports such as Leith, where Inch Cape's components were staged, are competing to become assembly and maintenance hubs. AR7 also included a Clean Industry Bonus budget of around £544m, which rewards developers for investing in the supply chain. For AR8 the bonus continues, and signing the interim Fair Work Charter becomes a minimum requirement for bidders.</p>
+<p>Offshore transmission is changing too. Ofgem is moving to an early competition model for offshore transmission owners, keeping a 98% availability target, and the period that generators have to commission their projects has been extended from 18 to 27 months. Grid charges (TNUoS) remain one of the main sources of uncertainty for AR8 bids.</p>
+
+<h2>How much electricity offshore wind already provides</h2>
+<p>According to The Crown Estate, offshore wind supplied <strong>nearly a fifth of UK electricity in 2025</strong>, generating <strong>52 TWh</strong>, enough for about 15.5 million homes. The operational fleet is made up of around 46 fully commissioned wind farms and more than 2,800 turbines. Under construction are a further 11.4 GW across eight wind farms and 801 turbines, up from 7.8 GW a year earlier.</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Date</th><th>Milestone</th></tr></thead>
+  <tbody>
+    <tr><td>January 2026</td><td>AR7 results: record 8.4 GW of offshore wind contracts</td></tr>
+    <tr><td>17 December 2026</td><td>Hornsea 3 (2.9 GW) delivers first power</td></tr>
+    <tr><td>24 December 2026</td><td>Inch Cape (1,080 MW) delivers first power</td></tr>
+    <tr><td>Late 2027</td><td>Inch Cape expected to be fully operational</td></tr>
+    <tr><td>2030</td><td>UK target of 43 to 50 GW; forecasts point to about 37 GW fully commissioned</td></tr>
+    <tr><td>2040</td><td>Scotland's target of 40 GW</td></tr>
+  </tbody>
+</table></div>
 
 <h2>What it means for the people behind the projects</h2>
 <p>The Crown Estate estimates that about <strong>40,000 people</strong> work in UK offshore wind, and that the figure could reach <strong>94,000 by 2030</strong>. Every project that moves from construction to decades of operation changes the profiles in demand:</p>
