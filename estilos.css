@@ -526,3 +526,22 @@
     .hero-grid { align-items: start; }
     .hero-grid > div:first-child { padding-top: 0; }
   }
+
+  /* ===== Artículos largos: índice y preguntas ===== */
+  .news-toc { margin: 8px 0 36px; padding: 22px 26px; background: var(--white); border: 1px solid var(--line); border-left: 3px solid var(--brass-lt); }
+  .news-toc b { display: block; font-size: 12px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--brass); margin-bottom: 8px; }
+  .news-toc ol { margin: 0 0 0 20px; }
+  .news-toc li { font-size: 15px; }
+  .news-toc li + li { margin-top: 4px; }
+  .news-toc a { text-decoration: none; }
+  .news-body h2 { scroll-margin-top: 96px; }
+  .news-body h3 { font-family: var(--serif); font-weight: 500; font-size: 24px; color: var(--ink); margin: 28px 0 8px; }
+  .news-body table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 15px; background: var(--white); }
+  .news-body th, .news-body td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  .news-body th { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--brass); font-weight: 600; }
+  .news-body td:last-child, .news-body th:last-child { text-align: right; }
+  .news-body .table-wrap { overflow-x: auto; }
+  .news-body blockquote.key { margin: 28px 0; padding: 20px 24px; background: var(--ink); color: var(--white); font-size: 17px; }
+  .news-body blockquote.key strong { color: var(--brass-lt); }
+  .news-faq { padding: 0; margin-top: 48px; }
+  .news-faq .faq { margin-top: 12px; }
