@@ -71,7 +71,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/estilos.css?v=15">
+<link rel="stylesheet" href="/estilos.css?v=17">
 </head>
 <body>
 <nav id="nav">
@@ -121,9 +121,10 @@
           cards = document.querySelectorAll("#news-grid .news-card"), empty = document.getElementById("news-empty"), tag = "";
       function norm(s) { return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
       function run() {
-        var t = norm(q.value.trim()), n = 0;
+        var t = norm(q.value).split(/\s+/).filter(Boolean), n = 0;
         cards.forEach(function (c) {
-          var ok = (!tag || c.dataset.tag === tag) && (!t || norm(c.dataset.text).indexOf(t) > -1);
+          var txt = norm(c.dataset.text);
+          var ok = (!tag || c.dataset.tag === tag) && t.every(function (w) { return txt.indexOf(w) > -1; });
           c.hidden = !ok; if (ok) { n++; c.classList.add("in"); }
         });
         empty.hidden = n > 0;
@@ -135,7 +136,7 @@
     });
     </script>
     <div class="news-grid" id="news-grid">
-      <a class="news-card reveal" href="/it/attualita/rinnovabili-21-gw-incentivati-non-in-esercizio/" data-tag="Energie rinnovabili" data-text="rinnovabili in italia nel 2026: 21 gw incentivati ma fermi e 48 gw da installare entro il 2030 rinnovabili in italia 2026: oltre 21 gw incentivati ma non in esercizio, 6,2 gw installati fino a ottobre e 48 gw ancora da realizzare entro il 2030. dati terna e gse, cause e lavoro. energie rinnovabili">
+      <a class="news-card reveal" href="/it/attualita/rinnovabili-21-gw-incentivati-non-in-esercizio/" data-tag="Energie rinnovabili" data-text="rinnovabili in italia nel 2026: 21 gw incentivati ma fermi e 48 gw da installare entro il 2030 rinnovabili in italia 2026: oltre 21 gw incentivati ma non in esercizio, 6,2 gw installati fino a ottobre e 48 gw ancora da realizzare entro il 2030. dati terna e gse, cause e lavoro. energie rinnovabili quanta energia rinnovabile produce l&#x27;italia? quanti gw di rinnovabili ci sono in italia? perché tanti impianti rinnovabili incentivati non sono ancora in funzione? quanti gw di rinnovabili deve installare l&#x27;italia entro il 2030? quali profili cercano le aziende delle rinnovabili in italia? grande portafoglio che aspetta solo essere costruito secondo ultimo monitoraggio del gse ammessi agli incentivi esercizio cui circa fotovoltaici allo stesso tempo mostrano ritmo installazione 2026 stabile insufficiente per raggiungere obiettivo bisognerebbe accelerare numeri tra gennaio domanda elettrica italiana cresciuta 271 559 gwh hanno coperto con 113 085 prodotti quadro fonte molto diverso gen-ott produzione variazione fotovoltaico 418 idroelettrico 261 totale cresce sostenuto calo dell legato alla minore piovosità quasi annullato effetto sul mese meno favorevole della potenza installata era 734 212 129 eolici stati aggiunti 205 699 500 eolico greenreport proietta medio dei primi dieci mesi dovrebbe chiudersi intorno dato sostanzialmente rispetto 2025 più rilevante fine anno arriva dal già ottenuto accesso entrati resto soprattutto notizia stata riportata sia qualenergia news110 stesse cifre gli partono ritardi nelle autorizzazioni primo ostacolo difficoltà connessione rete sistema assorbire molta nuova alcuni casi una pianificazione territoriale adeguata stima parte consistente questa capacità possa entrare funzione 2027-2028 soluzioni indicate rapide maggiore coordinamento enti locali gestori industria entrassero equivarrebbero tre anni installazioni attuale quanto manca davvero decreto aree idonee 2024 fissa 001 2020 due analisi indipendenti entrambe basate sui arrivano conclusioni coerenti indicatore installato 2021 722 novembre riparte 097 279 621 necessario 985 leggermente avanti traiettoria intermedia aveva 902 previsto dodici regioni ritardo propri obiettivi scarti maggiori sardegna 738 calabria 414 toscana 312 legambiente citata complessivo cosa serve sbloccare cantieri trasformare funzionanti richiede cose veloci livello regionale investimenti nella trasmissione distribuzione connessioni industriale costruire cioè epc fornitori moduli inverter trasformatori persone qui collo bottiglia sposta dalla burocrazia mercato lavoro significa talenti settore passare aumentare aperti contemporaneamente direttori costruzione project manager utility-scale ingegneri sottostazioni gestire pratiche opere responsabili permitting sviluppatori esperienza figure procurement asset parco specialisti accumuli elettrico integrare tanta solare competizione utility stessi destinata spesso candidati migliori vanno cercati chi oggi anche spagna dove molti professionisti progetti taglia scopri nostro approccio come headhunter">
         <img src="/it/attualita/rinnovabili-21-gw-incentivati-non-in-esercizio/foto.jpg" alt="Pannelli dell&#x27;impianto fotovoltaico di Mazzarrà Sant&#x27;Andrea, in Sicilia" width="1200" height="630" loading="lazy">
         <div class="news-card-body">
           <span class="k">Energie rinnovabili · <time datetime="2026-12-28">28 dicembre 2026</time></span>
