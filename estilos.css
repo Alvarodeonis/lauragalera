@@ -524,5 +524,5 @@
   @media (min-width: 901px) {
     .hero { padding-top: clamp(32px, 4vw, 56px); }
     .hero-grid { align-items: start; }
-    .hero-grid > div:first-child { padding-top: clamp(16px, 3vw, 48px); }
+    .hero-grid > div:first-child { padding-top: 8px; }
   }
