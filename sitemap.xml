@@ -330,4 +330,108 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://lauragalera.es/it/headhunter-ingegneria/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lauragalera.es/headhunter-ingenieria/"/>
   </url>
+  <!-- actualidad -->
+  <url>
+    <loc>https://lauragalera.es/actualidad/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauragalera.es/actualidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauragalera.es/en/news/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://lauragalera.es/pt/atualidade/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lauragalera.es/fr/actualites/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lauragalera.es/de/aktuelles/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lauragalera.es/it/attualita/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauragalera.es/actualidad/"/>
+  </url>
+  <url>
+    <loc>https://lauragalera.es/actualidad/baterias-almacenamiento-espana-2026/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://lauragalera.es/actualidad/fotovoltaica-lidera-mix-electrico-2026/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://lauragalera.es/actualidad/ingenieros-reclaman-industrializacion-y-pacto-infraestructuras/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://lauragalera.es/en/news/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauragalera.es/actualidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauragalera.es/en/news/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://lauragalera.es/pt/atualidade/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lauragalera.es/fr/actualites/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lauragalera.es/de/aktuelles/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lauragalera.es/it/attualita/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauragalera.es/actualidad/"/>
+  </url>
+  <url>
+    <loc>https://lauragalera.es/en/news/global-battery-storage-ten-times-2022/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://lauragalera.es/en/news/inch-cape-offshore-wind-first-power/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://lauragalera.es/pt/atualidade/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauragalera.es/actualidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauragalera.es/en/news/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://lauragalera.es/pt/atualidade/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lauragalera.es/fr/actualites/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lauragalera.es/de/aktuelles/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lauragalera.es/it/attualita/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauragalera.es/actualidad/"/>
+  </url>
+  <url>
+    <loc>https://lauragalera.es/pt/atualidade/meta-49-renovaveis-2030/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://lauragalera.es/fr/actualites/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauragalera.es/actualidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauragalera.es/en/news/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://lauragalera.es/pt/atualidade/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lauragalera.es/fr/actualites/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lauragalera.es/de/aktuelles/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lauragalera.es/it/attualita/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauragalera.es/actualidad/"/>
+  </url>
+  <url>
+    <loc>https://lauragalera.es/fr/actualites/nucleaire-huit-nouveaux-reacteurs/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://lauragalera.es/de/aktuelles/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauragalera.es/actualidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauragalera.es/en/news/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://lauragalera.es/pt/atualidade/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lauragalera.es/fr/actualites/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lauragalera.es/de/aktuelles/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lauragalera.es/it/attualita/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauragalera.es/actualidad/"/>
+  </url>
+  <url>
+    <loc>https://lauragalera.es/de/aktuelles/industrie-energiewende-basf-thyssenkrupp-shell/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://lauragalera.es/it/attualita/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lauragalera.es/actualidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lauragalera.es/en/news/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://lauragalera.es/pt/atualidade/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lauragalera.es/fr/actualites/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lauragalera.es/de/aktuelles/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lauragalera.es/it/attualita/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lauragalera.es/actualidad/"/>
+  </url>
+  <url>
+    <loc>https://lauragalera.es/it/attualita/rinnovabili-21-gw-incentivati-non-in-esercizio/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <!-- /actualidad -->
 </urlset>
