@@ -27,7 +27,7 @@ from datetime import date
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "_actualidad")
 SITE = "https://lauragalera.es"
-CSS_VERSION = "13"
+CSS_VERSION = "14"
 
 LANGS = {
     "es": dict(prefix="", section="actualidad", name="Actualidad", home="Inicio", locale="es_ES",
@@ -36,7 +36,7 @@ LANGS = {
                title="Actualidad del sector energético e industrial en España | Laura Galera",
                desc="Noticias y análisis del sector energético, las renovables y la industria en España, y lo que significan para la contratación de directivos e ingenieros.",
                intro="Las noticias más relevantes de la energía, las renovables y la industria en España, con una lectura de lo que significan para las empresas y para el talento del sector.",
-               sources="Fuentes", published="Publicado el", read="Leer", back="Volver a Actualidad",
+               photo="Foto", sources="Fuentes", published="Publicado el", read="Leer", back="Volver a Actualidad",
                more="Más actualidad", months=["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
                datefmt="{d} de {m} de {y}",
                home_h2="Lo último del <em>sector</em>", all="Ver toda la actualidad",
@@ -47,7 +47,7 @@ LANGS = {
                title="Energy and Industry News from Around the World | Laura Galera",
                desc="News and analysis on energy, renewables and industry worldwide, and what they mean for hiring executives and engineers.",
                intro="The most relevant energy, renewables and industry news from around the world, with a view on what it means for companies and for talent in the sector.",
-               sources="Sources", published="Published", read="Read", back="Back to News",
+               photo="Photo", sources="Sources", published="Published", read="Read", back="Back to News",
                more="More news", months=["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
                datefmt="{d} {m} {y}",
                home_h2="Latest from the <em>sector</em>", all="See all news",
@@ -58,7 +58,7 @@ LANGS = {
                title="Atualidade do Setor Energético e Industrial em Portugal | Laura Galera",
                desc="Notícias e análise do setor energético, das renováveis e da indústria em Portugal, e o que significam para a contratação de diretores e engenheiros.",
                intro="As notícias mais relevantes da energia, das renováveis e da indústria em Portugal, com uma leitura do que significam para as empresas e para o talento do setor.",
-               sources="Fontes", published="Publicado a", read="Ler", back="Voltar à Atualidade",
+               photo="Foto", sources="Fontes", published="Publicado a", read="Ler", back="Voltar à Atualidade",
                more="Mais atualidade", months=["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"],
                datefmt="{d} de {m} de {y}",
                home_h2="O mais recente do <em>setor</em>", all="Ver toda a atualidade",
@@ -69,7 +69,7 @@ LANGS = {
                title="Actualités de l'Énergie et de l'Industrie en France | Laura Galera",
                desc="Actualités et analyses du secteur de l'énergie, des renouvelables et de l'industrie en France, et ce qu'elles signifient pour le recrutement de dirigeants et d'ingénieurs.",
                intro="Les actualités les plus importantes de l'énergie, des renouvelables et de l'industrie en France, avec une lecture de ce qu'elles signifient pour les entreprises et les talents du secteur.",
-               sources="Sources", published="Publié le", read="Lire", back="Retour aux actualités",
+               photo="Photo", sources="Sources", published="Publié le", read="Lire", back="Retour aux actualités",
                more="Plus d'actualités", months=["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"],
                datefmt="{d} {m} {y}",
                home_h2="Les dernières nouvelles <em>du secteur</em>", all="Voir toutes les actualités",
@@ -80,7 +80,7 @@ LANGS = {
                title="Aktuelles aus Energie und Industrie in Deutschland | Laura Galera",
                desc="Nachrichten und Analysen zu Energie, erneuerbaren Energien und Industrie in Deutschland und was sie für die Besetzung von Führungs- und Fachkräften bedeuten.",
                intro="Die wichtigsten Nachrichten aus Energie, erneuerbaren Energien und Industrie in Deutschland, mit einer Einordnung, was sie für Unternehmen und Talente der Branche bedeuten.",
-               sources="Quellen", published="Veröffentlicht am", read="Lesen", back="Zurück zu Aktuelles",
+               photo="Foto", sources="Quellen", published="Veröffentlicht am", read="Lesen", back="Zurück zu Aktuelles",
                more="Weitere Nachrichten", months=["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"],
                datefmt="{d}. {m} {y}",
                home_h2="Neues aus der <em>Branche</em>", all="Alle Nachrichten ansehen",
@@ -91,7 +91,7 @@ LANGS = {
                title="Attualità del Settore Energetico e Industriale in Italia | Laura Galera",
                desc="Notizie e analisi su energia, rinnovabili e industria in Italia, e cosa significano per la selezione di dirigenti e ingegneri.",
                intro="Le notizie più rilevanti su energia, rinnovabili e industria in Italia, con una lettura di cosa significano per le aziende e per i talenti del settore.",
-               sources="Fonti", published="Pubblicato il", read="Leggi", back="Torna all'Attualità",
+               photo="Foto", sources="Fonti", published="Pubblicato il", read="Leggi", back="Torna all'Attualità",
                more="Altre notizie", months=["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"],
                datefmt="{d} {m} {y}",
                home_h2="Le ultime dal <em>settore</em>", all="Vedi tutta l'attualità",
@@ -219,7 +219,7 @@ def head(lang, title, desc, canonical, og_type, image, alternates=None, schema=N
 def card(a, lang, heading="h2"):
     c = LANGS[lang]
     return f"""      <a class="news-card reveal" href="{a['url']}">
-        <img src="{a['image']}" alt="{esc(a['title'])}" width="1200" height="630" loading="lazy">
+        <img src="{a['image']}" alt="{esc(a.get('image_alt') or a['title'])}" width="1200" height="630" loading="lazy">
         <div class="news-card-body">
           <span class="k">{esc(a['tag'])} · <time datetime="{a['date']}">{fmt_date(lang, a['date'])}</time></span>
           <{heading}>{esc(a['title'])}</{heading}>
@@ -262,7 +262,17 @@ def build_article(a, others, parts):
     if a.get("updated") and a["updated"] != a["date"]:
         upd = f' · {c["updatedl"]} <time datetime="{a["updated"]}">{fmt_date(lang, a["updated"])}</time>'
     src = "".join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}</a></li>' for t, u in a["sources"])
-    credit = f'<figcaption>{esc(a["image_credit"])}</figcaption>' if a.get("image_credit") else ""
+    credit = ""
+    if a.get("image_credit"):
+        # image_credit: "Diego Delso" ; image_source: página del archivo ; image_license: "CC BY-SA 4.0 | URL"
+        who = esc(a["image_credit"])
+        if a.get("image_source"):
+            who = f'<a href="{esc(a["image_source"])}" target="_blank" rel="noopener">{who}</a>'
+        lic = ""
+        if a.get("image_license"):
+            ln, _, lu = a["image_license"].partition("|")
+            lic = f' · <a href="{esc(lu.strip())}" target="_blank" rel="noopener license">{esc(ln.strip())}</a>' if lu.strip() else f" · {esc(ln.strip())}"
+        credit = f'<figcaption>{c["photo"]}: {who}{lic}</figcaption>'
     more = ""
     if others:
         more = f"""
@@ -284,7 +294,7 @@ def build_article(a, others, parts):
     <h1>{esc(a['title'])}</h1>
     <p class="news-meta">{c['published']} <time datetime="{a['date']}">{fmt_date(lang, a['date'])}</time>{upd} · {minutes} {c['minread']}</p>
   </header>
-  <figure class="wrap news-cover"><img src="{a['image']}" alt="{esc(a['figure'])} {esc(a['figure_label'])}" width="1200" height="630" fetchpriority="high">{credit}</figure>
+  <figure class="wrap news-cover"><img src="{a['image']}" alt="{esc(a.get('image_alt') or a['figure'] + ' ' + a['figure_label'])}" width="1200" height="630" fetchpriority="high">{credit}</figure>
   <div class="wrap news-body">
 {toc_html}
 {body}
@@ -462,7 +472,7 @@ def home_block(lang, items):
     c = LANGS[lang]
     p = os.path.join(ROOT, c["prefix"].lstrip("/"), "index.html")
     s = open(p, encoding="utf-8").read()
-    s = re.sub(r"\n<!-- ============ ACTUALIDAD ============ -->.*?<!-- /actualidad-home -->\n", "\n", s, flags=re.S)
+    s = re.sub(r"\n<!-- ============ ACTUALIDAD ============ -->.*?<!-- /actualidad-home -->\n", "", s, flags=re.S)
     if items:
         cards = "".join(card(a, lang, "h3") for a in items[:3])
         block = f"""

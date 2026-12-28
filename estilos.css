@@ -516,6 +516,17 @@
   .home-news .news-card { border-color: rgba(255,255,255,.08); }
   .home-news .news-card img { border-bottom: 1px solid rgba(255,255,255,.08); }
 
+  /* ===== Cabecera: que el subtítulo del logo nunca toque el menú ===== */
+  nav .wrap { gap: 28px; }
+  @media (min-width: 1201px) { nav ul.menu { gap: 26px; } }
+  @media (min-width: 1101px) and (max-width: 1240px) { .logo .hide-sm { display: none; } }
+  /* Portada: menos aire entre el menú y el texto principal */
+  @media (min-width: 901px) {
+    .hero { padding-top: 14px; }
+    .hero-grid { align-items: start; }
+    .hero-grid > div:first-child { padding-top: 0; }
+  }
+
   /* ===== Artículos largos: índice y preguntas ===== */
   .news-toc { margin: 8px 0 36px; padding: 22px 26px; background: var(--white); border: 1px solid var(--line); border-left: 3px solid var(--brass-lt); }
   .news-toc b { display: block; font-size: 12px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--brass); margin-bottom: 8px; }

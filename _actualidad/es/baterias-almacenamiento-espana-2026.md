@@ -16,6 +16,11 @@ faq: ¿Qué es un sistema BESS? | BESS son las siglas de Battery Energy Storage 
 faq: ¿Cuántos proyectos de almacenamiento hay en tramitación en España? | Hay 48,8 GW de baterías solicitados. De ellos, 34,3 GW ya tienen permiso de acceso a la red y otros 14,6 GW están en tramitación. 23,3 GW van asociados a plantas eólicas o solares y 10,9 GW son baterías independientes.
 faq: ¿Cuánto cuesta construir el almacenamiento que necesita España? | Según el webinar de AleaSoft de diciembre de 2026, construir 15 GW de baterías antes de 2030 exigiría entre 7.000 y 8.000 millones de euros, de los que la banca tendría que aportar unos 5.000 millones con un apalancamiento del 70%.
 faq: ¿Qué perfiles profesionales demanda el almacenamiento con baterías? | Ingenieros de sistemas BESS, especialistas en conexión a red y electrónica de potencia, directores de construcción con experiencia en almacenamiento, y perfiles de financiación estructurada y de mercado eléctrico capaces de cerrar contratos de tolling y optimizar ingresos.
+image: /actualidad/baterias-almacenamiento-espana-2026/foto.jpg
+image_alt: Contenedores de baterías de un sistema de almacenamiento conectado a la red junto a una central eléctrica
+image_credit: Simon Mannweiler (Wikimedia Commons)
+image_source: https://commons.wikimedia.org/wiki/File:Gro%C3%9Fbatteriespeicher_Kraftwerk_Weiher_(2016)_01.jpg
+image_license: CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0
 ---
 <p class="lead">El almacenamiento con baterías ha despegado en España, aunque desde muy abajo. Según Red Eléctrica, el país cierra 2026 con <strong>324 MW de baterías conectadas a la red, el triple que los 96 MW de 2025</strong>. Lo que viene es mucho mayor: hay 48,8 GW solicitados, 150 veces lo instalado. El reto ya no es conseguir permisos, sino financiar y construir.</p>
 

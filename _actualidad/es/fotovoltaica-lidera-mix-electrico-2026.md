@@ -16,6 +16,11 @@ faq: ¿Qué porcentaje de la electricidad de España es renovable? | En 2026 las
 faq: ¿Cuánta potencia eólica y solar hay instalada en España? | El Observatorio Sectorial DBK de Informa estima que la potencia eólica y solar rozará los 93.000 MW al cierre de 2026, unos 7.000 MW más que en 2025. La fotovoltaica se acercará a 57.000 MW.
 faq: ¿Por qué se frena la instalación de renovables en España? | Por la volatilidad de precios, las dudas sobre la rentabilidad y la sobrecapacidad en algunas zonas. En 2025 hubo 798 horas con precios iguales o inferiores a cero y 5.414 GWh de vertidos técnicos, y varias eléctricas han recortado su inversión en renovables para destinarla a redes.
 faq: ¿Qué empleos genera la energía solar en España? | La Unión Española Fotovoltaica (UNEF) asocia al sector 134.708 empleos y una contribución de 9.841 millones de euros al PIB. Los perfiles más demandados hoy están en operación y mantenimiento, almacenamiento, conexión a red, gestión de activos y comercialización de energía.
+image: /actualidad/fotovoltaica-lidera-mix-electrico-2026/foto.jpg
+image_alt: Campo de paneles solares de la planta fotovoltaica de Frechilla de Almazán, en Soria
+image_credit: Diego Delso (Wikimedia Commons)
+image_source: https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_fotovolt%C3%A1ica_en_Frechilla_de_Almaz%C3%A1n,_Soria,_Espa%C3%B1a,_2015-12-29,_DD_76.JPG
+image_license: CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0
 ---
 <p class="lead">2026 será recordado como el año en que el sol adelantó al viento. Según el avance de Red Eléctrica publicado el 21 de diciembre, con datos hasta el día 17, la <strong>solar fotovoltaica produjo casi 61 TWh, el 21,3% de la electricidad generada en España</strong>, y se convierte por primera vez en la primera tecnología del sistema eléctrico, por delante de la eólica. Detrás del récord hay, sin embargo, un sector que crece más despacio y que está cambiando el tipo de profesionales que necesita.</p>
 
