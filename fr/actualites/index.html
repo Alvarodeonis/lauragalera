@@ -71,7 +71,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/estilos.css?v=14">
+<link rel="stylesheet" href="/estilos.css?v=15">
 </head>
 <body>
 <nav id="nav">
@@ -111,8 +111,31 @@
 
 <section class="news-list">
   <div class="wrap">
-    <div class="news-grid">
-      <a class="news-card reveal" href="/fr/actualites/nucleaire-huit-nouveaux-reacteurs/">
+    <div class="news-filters">
+      <label class="news-search"><span class="sr">Rechercher</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="news-q" placeholder="Rechercher une actualité…" autocomplete="off"></label>
+      <div class="chips" role="group"><button type="button" class="chip on" data-tag="">Toutes</button><button type="button" class="chip" data-tag="Nucléaire">Nucléaire</button></div>
+    </div>
+    <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var q = document.getElementById("news-q"), chips = document.querySelectorAll(".news-filters .chip"),
+          cards = document.querySelectorAll("#news-grid .news-card"), empty = document.getElementById("news-empty"), tag = "";
+      function norm(s) { return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
+      function run() {
+        var t = norm(q.value.trim()), n = 0;
+        cards.forEach(function (c) {
+          var ok = (!tag || c.dataset.tag === tag) && (!t || norm(c.dataset.text).indexOf(t) > -1);
+          c.hidden = !ok; if (ok) { n++; c.classList.add("in"); }
+        });
+        empty.hidden = n > 0;
+      }
+      q.addEventListener("input", run);
+      chips.forEach(function (b) { b.addEventListener("click", function () {
+        tag = b.dataset.tag; chips.forEach(function (x) { x.classList.toggle("on", x === b); }); run();
+      }); });
+    });
+    </script>
+    <div class="news-grid" id="news-grid">
+      <a class="news-card reveal" href="/fr/actualites/nucleaire-huit-nouveaux-reacteurs/" data-tag="Nucléaire" data-text="nucléaire : la france ajoute huit réacteurs aux six epr2 déjà prévus le 8 décembre 2026, le président a annoncé huit nouveaux réacteurs à chinon, nogent-sur-seine, creys-mépieu et le blayais, en plus des six epr2. ce que cela change pour l&#x27;ingénierie. nucléaire">
         <img src="/fr/actualites/nucleaire-huit-nouveaux-reacteurs/portada.jpg" alt="Nucléaire : la France ajoute huit réacteurs aux six EPR2 déjà prévus" width="1200" height="630" loading="lazy">
         <div class="news-card-body">
           <span class="k">Nucléaire · <time datetime="2026-12-28">28 décembre 2026</time></span>
@@ -122,6 +145,7 @@
         </div>
       </a>
     </div>
+    <p class="news-empty" id="news-empty" hidden>Aucune actualité ne correspond.</p>
   </div>
 </section>
 

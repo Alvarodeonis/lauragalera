@@ -545,3 +545,16 @@
   .news-body blockquote.key strong { color: var(--brass-lt); }
   .news-faq { padding: 0; margin-top: 48px; }
   .news-faq .faq { margin-top: 12px; }
+
+  /* ===== Actualidad: buscador y filtros ===== */
+  .news-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; margin-bottom: 32px; }
+  .news-search { display: flex; align-items: center; gap: 10px; flex: 1 1 280px; max-width: 420px; padding: 0 16px; background: var(--white); border: 1px solid var(--line); color: var(--muted); }
+  .news-search:focus-within { border-color: var(--brass-lt); }
+  .news-search input { flex: 1; border: 0; outline: 0; background: transparent; padding: 13px 0; font: 15px var(--sans); color: var(--text); }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { padding: 9px 16px; border: 1px solid var(--line); background: var(--white); font: 500 13px var(--sans); color: var(--muted); cursor: pointer; border-radius: 999px; transition: border-color .2s, color .2s, background .2s; }
+  .chip:hover { border-color: var(--brass-lt); color: var(--ink); }
+  .chip.on { background: var(--ink); border-color: var(--ink); color: var(--white); }
+  .news-card[hidden] { display: none; }
+  .news-empty { color: var(--muted); margin-top: 24px; }
