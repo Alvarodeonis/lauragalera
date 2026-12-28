@@ -530,7 +530,8 @@ def home_block(lang, items):
 </section>
 <!-- /actualidad-home -->
 """
-        s = s.replace("\n<!-- ============ ENFOQUE ============ -->", block + "\n<!-- ============ ENFOQUE ============ -->", 1)
+        # Justo debajo de la cabecera (foto y botones), antes de las cifras
+        s = s.replace("\n<!-- ============ CIFRAS ============ -->", block + "\n<!-- ============ CIFRAS ============ -->", 1)
     open(p, "w", encoding="utf-8").write(s)
 
 
