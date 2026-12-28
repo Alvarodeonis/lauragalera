@@ -71,7 +71,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/estilos.css?v=14">
+<link rel="stylesheet" href="/estilos.css?v=15">
 </head>
 <body>
 <nav id="nav">
@@ -111,8 +111,31 @@
 
 <section class="news-list">
   <div class="wrap">
-    <div class="news-grid">
-      <a class="news-card reveal" href="/it/attualita/rinnovabili-21-gw-incentivati-non-in-esercizio/">
+    <div class="news-filters">
+      <label class="news-search"><span class="sr">Cerca</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="news-q" placeholder="Cerca notizie…" autocomplete="off"></label>
+      <div class="chips" role="group"><button type="button" class="chip on" data-tag="">Tutte</button><button type="button" class="chip" data-tag="Energie rinnovabili">Energie rinnovabili</button></div>
+    </div>
+    <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var q = document.getElementById("news-q"), chips = document.querySelectorAll(".news-filters .chip"),
+          cards = document.querySelectorAll("#news-grid .news-card"), empty = document.getElementById("news-empty"), tag = "";
+      function norm(s) { return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
+      function run() {
+        var t = norm(q.value.trim()), n = 0;
+        cards.forEach(function (c) {
+          var ok = (!tag || c.dataset.tag === tag) && (!t || norm(c.dataset.text).indexOf(t) > -1);
+          c.hidden = !ok; if (ok) { n++; c.classList.add("in"); }
+        });
+        empty.hidden = n > 0;
+      }
+      q.addEventListener("input", run);
+      chips.forEach(function (b) { b.addEventListener("click", function () {
+        tag = b.dataset.tag; chips.forEach(function (x) { x.classList.toggle("on", x === b); }); run();
+      }); });
+    });
+    </script>
+    <div class="news-grid" id="news-grid">
+      <a class="news-card reveal" href="/it/attualita/rinnovabili-21-gw-incentivati-non-in-esercizio/" data-tag="Energie rinnovabili" data-text="rinnovabili in italia: oltre 21 gw incentivati ma non ancora in esercizio secondo il monitoraggio del gse, oltre 21 gw di impianti rinnovabili, circa 19 gw fotovoltaici, sono ammessi agli incentivi ma non ancora in funzione. le cause e cosa significa per il settore. energie rinnovabili">
         <img src="/it/attualita/rinnovabili-21-gw-incentivati-non-in-esercizio/portada.jpg" alt="Rinnovabili in Italia: oltre 21 GW incentivati ma non ancora in esercizio" width="1200" height="630" loading="lazy">
         <div class="news-card-body">
           <span class="k">Energie rinnovabili · <time datetime="2026-12-28">28 dicembre 2026</time></span>
@@ -122,6 +145,7 @@
         </div>
       </a>
     </div>
+    <p class="news-empty" id="news-empty" hidden>Nessuna notizia trovata.</p>
   </div>
 </section>
 

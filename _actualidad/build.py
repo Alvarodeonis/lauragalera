@@ -27,7 +27,7 @@ from datetime import date
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "_actualidad")
 SITE = "https://lauragalera.es"
-CSS_VERSION = "14"
+CSS_VERSION = "15"
 
 LANGS = {
     "es": dict(prefix="", section="actualidad", name="Actualidad", home="Inicio", locale="es_ES",
@@ -40,7 +40,8 @@ LANGS = {
                more="Más actualidad", months=["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
                datefmt="{d} de {m} de {y}",
                home_h2="Lo último del <em>sector</em>", all="Ver toda la actualidad",
-               toc="En este artículo", faqh="Preguntas frecuentes", minread="min de lectura", updatedl="Actualizado el"),
+               toc="En este artículo", faqh="Preguntas frecuentes", minread="min de lectura", updatedl="Actualizado el",
+               search_ph="Buscar noticias…", all_tags="Todas", empty="No hay noticias con ese filtro.", search_l="Buscar"),
     "en": dict(prefix="/en", section="news", name="News", home="Home", locale="en_GB",
                template="en/industrial-headhunter", scope="World",
                h1="Energy and industry <em>news</em>",
@@ -51,7 +52,8 @@ LANGS = {
                more="More news", months=["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
                datefmt="{d} {m} {y}",
                home_h2="Latest from the <em>sector</em>", all="See all news",
-               toc="In this article", faqh="Frequently asked questions", minread="min read", updatedl="Updated"),
+               toc="In this article", faqh="Frequently asked questions", minread="min read", updatedl="Updated",
+               search_ph="Search news…", all_tags="All", empty="No news match this filter.", search_l="Search"),
     "pt": dict(prefix="/pt", section="atualidade", name="Atualidade", home="Início", locale="pt_PT",
                template="pt/headhunter-industria", scope="Portugal",
                h1="Atualidade do <em>setor</em>",
@@ -62,7 +64,8 @@ LANGS = {
                more="Mais atualidade", months=["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"],
                datefmt="{d} de {m} de {y}",
                home_h2="O mais recente do <em>setor</em>", all="Ver toda a atualidade",
-               toc="Neste artigo", faqh="Perguntas frequentes", minread="min de leitura", updatedl="Atualizado a"),
+               toc="Neste artigo", faqh="Perguntas frequentes", minread="min de leitura", updatedl="Atualizado a",
+               search_ph="Pesquisar notícias…", all_tags="Todas", empty="Não há notícias com este filtro.", search_l="Pesquisar"),
     "fr": dict(prefix="/fr", section="actualites", name="Actualités", home="Accueil", locale="fr_FR",
                template="fr/chasseur-de-tetes-industrie", scope="France",
                h1="Actualités du <em>secteur</em>",
@@ -73,7 +76,8 @@ LANGS = {
                more="Plus d'actualités", months=["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"],
                datefmt="{d} {m} {y}",
                home_h2="Les dernières nouvelles <em>du secteur</em>", all="Voir toutes les actualités",
-               toc="Dans cet article", faqh="Questions fréquentes", minread="min de lecture", updatedl="Mis à jour le"),
+               toc="Dans cet article", faqh="Questions fréquentes", minread="min de lecture", updatedl="Mis à jour le",
+               search_ph="Rechercher une actualité…", all_tags="Toutes", empty="Aucune actualité ne correspond.", search_l="Rechercher"),
     "de": dict(prefix="/de", section="aktuelles", name="Aktuelles", home="Startseite", locale="de_DE",
                template="de/headhunter-industrie", scope="Deutschland",
                h1="Aktuelles aus der <em>Branche</em>",
@@ -84,7 +88,8 @@ LANGS = {
                more="Weitere Nachrichten", months=["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"],
                datefmt="{d}. {m} {y}",
                home_h2="Neues aus der <em>Branche</em>", all="Alle Nachrichten ansehen",
-               toc="In diesem Artikel", faqh="Häufige Fragen", minread="Min. Lesezeit", updatedl="Aktualisiert am"),
+               toc="In diesem Artikel", faqh="Häufige Fragen", minread="Min. Lesezeit", updatedl="Aktualisiert am",
+               search_ph="Nachrichten durchsuchen…", all_tags="Alle", empty="Keine Nachrichten gefunden.", search_l="Suchen"),
     "it": dict(prefix="/it", section="attualita", name="Attualità", home="Home", locale="it_IT",
                template="it/headhunter-industria", scope="Italia",
                h1="Attualità del <em>settore</em>",
@@ -95,7 +100,8 @@ LANGS = {
                more="Altre notizie", months=["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"],
                datefmt="{d} {m} {y}",
                home_h2="Le ultime dal <em>settore</em>", all="Vedi tutta l'attualità",
-               toc="In questo articolo", faqh="Domande frequenti", minread="min di lettura", updatedl="Aggiornato il"),
+               toc="In questo articolo", faqh="Domande frequenti", minread="min di lettura", updatedl="Aggiornato il",
+               search_ph="Cerca notizie…", all_tags="Tutte", empty="Nessuna notizia trovata.", search_l="Cerca"),
 }
 LANG_NAMES = {"es": "Español", "en": "English", "pt": "Português", "fr": "Français", "de": "Deutsch", "it": "Italiano"}
 AUTHOR = {"@type": "Person", "@id": SITE + "/#laura", "name": "Laura Galera San Miguel", "url": SITE + "/"}
@@ -218,7 +224,7 @@ def head(lang, title, desc, canonical, og_type, image, alternates=None, schema=N
 
 def card(a, lang, heading="h2"):
     c = LANGS[lang]
-    return f"""      <a class="news-card reveal" href="{a['url']}">
+    return f"""      <a class="news-card reveal" href="{a['url']}" data-tag="{esc(a['tag'])}" data-text="{esc((a['title'] + ' ' + a['description'] + ' ' + a['tag']).lower())}">
         <img src="{a['image']}" alt="{esc(a.get('image_alt') or a['title'])}" width="1200" height="630" loading="lazy">
         <div class="news-card-body">
           <span class="k">{esc(a['tag'])} · <time datetime="{a['date']}">{fmt_date(lang, a['date'])}</time></span>
@@ -334,6 +340,39 @@ def add_ids(body):
     return re.sub(r"<h2([^>]*)>(.*?)</h2>", rep, body), toc
 
 
+def filters(lang, items):
+    c = LANGS[lang]
+    tags = []
+    for a in items:
+        if a["tag"] not in tags:
+            tags.append(a["tag"])
+    chips = f'<button type="button" class="chip on" data-tag="">{c["all_tags"]}</button>' + "".join(
+        f'<button type="button" class="chip" data-tag="{esc(t)}">{esc(t)}</button>' for t in tags)
+    return f"""<div class="news-filters">
+      <label class="news-search"><span class="sr">{c['search_l']}</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="news-q" placeholder="{c['search_ph']}" autocomplete="off"></label>
+      <div class="chips" role="group">{chips}</div>
+    </div>
+    <script>
+    document.addEventListener("DOMContentLoaded", function () {{
+      var q = document.getElementById("news-q"), chips = document.querySelectorAll(".news-filters .chip"),
+          cards = document.querySelectorAll("#news-grid .news-card"), empty = document.getElementById("news-empty"), tag = "";
+      function norm(s) {{ return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }}
+      function run() {{
+        var t = norm(q.value.trim()), n = 0;
+        cards.forEach(function (c) {{
+          var ok = (!tag || c.dataset.tag === tag) && (!t || norm(c.dataset.text).indexOf(t) > -1);
+          c.hidden = !ok; if (ok) {{ n++; c.classList.add("in"); }}
+        }});
+        empty.hidden = n > 0;
+      }}
+      q.addEventListener("input", run);
+      chips.forEach(function (b) {{ b.addEventListener("click", function () {{
+        tag = b.dataset.tag; chips.forEach(function (x) {{ x.classList.toggle("on", x === b); }}); run();
+      }}); }});
+    }});
+    </script>"""
+
+
 def build_index(lang, items, parts):
     c = LANGS[lang]
     nav, contact, footer = parts
@@ -362,8 +401,10 @@ def build_index(lang, items, parts):
 
 <section class="news-list">
   <div class="wrap">
-    <div class="news-grid">
+    {filters(lang, items)}
+    <div class="news-grid" id="news-grid">
 {''.join(card(a, lang) for a in items)}    </div>
+    <p class="news-empty" id="news-empty" hidden>{c['empty']}</p>
   </div>
 </section>
 
