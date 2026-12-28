@@ -27,7 +27,7 @@ from datetime import date
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "_actualidad")
 SITE = "https://lauragalera.es"
-CSS_VERSION = "13"
+CSS_VERSION = "14"
 
 LANGS = {
     "es": dict(prefix="", section="actualidad", name="Actualidad", home="Inicio", locale="es_ES",
