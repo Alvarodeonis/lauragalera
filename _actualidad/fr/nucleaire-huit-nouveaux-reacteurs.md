@@ -7,6 +7,11 @@ figure: 6 + 8
 figure_label: réacteurs EPR2 au programme de la relance nucléaire française
 source: info.gouv.fr · Nucléaire : huit nouveaux réacteurs pour électrifier la France | https://www.info.gouv.fr/actualite/nucleaire-huit-nouveaux-reacteurs-pour-electrifier-la-france
 source: L'Energeek · EDF et Orano signent plus de 10 milliards d'euros de contrats | https://lenergeek.com/2026/12/24/edf-orano-contrats-nucleaire-2040-decembre-2026/
+image: /fr/actualites/nucleaire-huit-nouveaux-reacteurs/foto.jpg
+image_alt: Vue aérienne de la centrale nucléaire de Flamanville et de son réacteur EPR, dans la Manche
+image_credit: JKremona (Wikimedia Commons)
+image_source: https://commons.wikimedia.org/wiki/File:Flamanville_Nuclear_Plant_2023.jpg
+image_license: CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0
 ---
 <p class="lead">La relance du nucléaire français change d'échelle. Lors du Conseil de politique nucléaire du <strong>8 décembre 2026</strong>, le Président de la République a annoncé la construction de <strong>huit réacteurs supplémentaires</strong>, qui s'ajoutent aux six EPR2 déjà programmés.</p>
 

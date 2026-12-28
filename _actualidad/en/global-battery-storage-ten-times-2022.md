@@ -7,6 +7,11 @@ figure: ~428 GW
 figure_label: of battery storage expected worldwide by the end of 2026, up from 43 GW in 2022
 source: El Independiente · El mundo almacena en baterías diez veces más energía que en 2022 (BloombergNEF, IEA, Energy Institute data) | https://www.elindependiente.com/economia/2026/12/23/el-mundo-almacena-en-baterias-diez-veces-mas-energia-que-en-2022/
 source: El Periódico de la Energía · AleaSoft on battery storage in Spain | https://elperiodicodelaenergia.com/espana-triplica-la-potencia-instalada-en-baterias-en-2026-y-encara-el-reto-de-ejecutar-nuevos-proyectos
+image: /en/news/global-battery-storage-ten-times-2022/foto.jpg
+image_alt: Rows of battery containers at the Reid Gardner grid-scale battery energy storage system in Nevada
+image_credit: Sig. Chiocciola (Wikimedia Commons)
+image_source: https://commons.wikimedia.org/wiki/File:Reid_Gardner_BESS.jpg
+image_license: CC0 | http://creativecommons.org/publicdomain/zero/1.0/deed.en
 ---
 <p class="lead">Battery storage has become the fastest-growing part of the power system. IEA data put global battery capacity at <strong>43 GW in 2022</strong>. According to BloombergNEF, around 188 GW will have been added in 2026 alone, taking the total to <strong>roughly 428 GW by year-end</strong>, a tenfold increase in about four years.</p>
 

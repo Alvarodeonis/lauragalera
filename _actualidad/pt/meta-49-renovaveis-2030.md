@@ -7,6 +7,11 @@ figure: 49%
 figure_label: de energias renováveis no consumo final bruto de energia em Portugal até 2030
 source: Observador · Portugal fixa como meta 49% de energias renováveis no consumo de energia até 2030 | https://observador.pt/2026/12/07/portugal-fixa-como-meta-49-de-energias-renovaveis-no-consumo-de-energia-ate-2030/
 source: Forbes Portugal · Portugal fixa como meta 49% de energias renováveis até 2030 | https://www.forbespt.com/portugal-fixa-como-meta-49-de-energias-renovaveis-no-consumo-de-energia-ate-2030/
+image: /pt/atualidade/meta-49-renovaveis-2030/foto.jpg
+image_alt: Aerogeradores de parques eólicos nas colinas do Bombarral, no Oeste de Portugal
+image_credit: Alexkom000 (Wikimedia Commons)
+image_source: https://commons.wikimedia.org/wiki/File:2025-11-27_Wind_farms_in_Bombarral.jpg
+image_license: CC BY 4.0 | https://creativecommons.org/licenses/by/4.0
 ---
 <p class="lead">Portugal já tem metas legais para a próxima fase da transição energética. O <strong>Decreto-Lei n.º 219-A/2026</strong>, de 3 de dezembro, conclui a transposição da diretiva europeia de energias renováveis (RED III) e fixa que as renováveis devem representar <strong>pelo menos 49% do consumo final bruto de energia até 2030</strong>.</p>
 
