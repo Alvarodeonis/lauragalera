@@ -522,7 +522,7 @@
   @media (min-width: 1101px) and (max-width: 1240px) { .logo .hide-sm { display: none; } }
   /* Portada: menos aire entre el menú y el texto principal */
   @media (min-width: 901px) {
-    .hero { padding-top: clamp(32px, 4vw, 56px); }
+    .hero { padding-top: 28px; }
     .hero-grid { align-items: start; }
-    .hero-grid > div:first-child { padding-top: 8px; }
+    .hero-grid > div:first-child { padding-top: 0; }
   }
