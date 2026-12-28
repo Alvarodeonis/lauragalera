@@ -38,7 +38,8 @@ LANGS = {
                intro="Las noticias más relevantes de la energía, las renovables y la industria en España, con una lectura de lo que significan para las empresas y para el talento del sector.",
                sources="Fuentes", published="Publicado el", read="Leer", back="Volver a Actualidad",
                more="Más actualidad", months=["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
-               datefmt="{d} de {m} de {y}"),
+               datefmt="{d} de {m} de {y}",
+               home_h2="Lo último del <em>sector</em>", all="Ver toda la actualidad"),
     "en": dict(prefix="/en", section="news", name="News", home="Home", locale="en_GB",
                template="en/industrial-headhunter", scope="World",
                h1="Energy and industry <em>news</em>",
@@ -47,7 +48,8 @@ LANGS = {
                intro="The most relevant energy, renewables and industry news from around the world, with a view on what it means for companies and for talent in the sector.",
                sources="Sources", published="Published", read="Read", back="Back to News",
                more="More news", months=["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
-               datefmt="{d} {m} {y}"),
+               datefmt="{d} {m} {y}",
+               home_h2="Latest from the <em>sector</em>", all="See all news"),
     "pt": dict(prefix="/pt", section="atualidade", name="Atualidade", home="Início", locale="pt_PT",
                template="pt/headhunter-industria", scope="Portugal",
                h1="Atualidade do <em>setor</em>",
@@ -56,7 +58,8 @@ LANGS = {
                intro="As notícias mais relevantes da energia, das renováveis e da indústria em Portugal, com uma leitura do que significam para as empresas e para o talento do setor.",
                sources="Fontes", published="Publicado a", read="Ler", back="Voltar à Atualidade",
                more="Mais atualidade", months=["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"],
-               datefmt="{d} de {m} de {y}"),
+               datefmt="{d} de {m} de {y}",
+               home_h2="O mais recente do <em>setor</em>", all="Ver toda a atualidade"),
     "fr": dict(prefix="/fr", section="actualites", name="Actualités", home="Accueil", locale="fr_FR",
                template="fr/chasseur-de-tetes-industrie", scope="France",
                h1="Actualités du <em>secteur</em>",
@@ -65,7 +68,8 @@ LANGS = {
                intro="Les actualités les plus importantes de l'énergie, des renouvelables et de l'industrie en France, avec une lecture de ce qu'elles signifient pour les entreprises et les talents du secteur.",
                sources="Sources", published="Publié le", read="Lire", back="Retour aux actualités",
                more="Plus d'actualités", months=["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"],
-               datefmt="{d} {m} {y}"),
+               datefmt="{d} {m} {y}",
+               home_h2="Les dernières nouvelles <em>du secteur</em>", all="Voir toutes les actualités"),
     "de": dict(prefix="/de", section="aktuelles", name="Aktuelles", home="Startseite", locale="de_DE",
                template="de/headhunter-industrie", scope="Deutschland",
                h1="Aktuelles aus der <em>Branche</em>",
@@ -74,7 +78,8 @@ LANGS = {
                intro="Die wichtigsten Nachrichten aus Energie, erneuerbaren Energien und Industrie in Deutschland, mit einer Einordnung, was sie für Unternehmen und Talente der Branche bedeuten.",
                sources="Quellen", published="Veröffentlicht am", read="Lesen", back="Zurück zu Aktuelles",
                more="Weitere Nachrichten", months=["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"],
-               datefmt="{d}. {m} {y}"),
+               datefmt="{d}. {m} {y}",
+               home_h2="Neues aus der <em>Branche</em>", all="Alle Nachrichten ansehen"),
     "it": dict(prefix="/it", section="attualita", name="Attualità", home="Home", locale="it_IT",
                template="it/headhunter-industria", scope="Italia",
                h1="Attualità del <em>settore</em>",
@@ -83,7 +88,8 @@ LANGS = {
                intro="Le notizie più rilevanti su energia, rinnovabili e industria in Italia, con una lettura di cosa significano per le aziende e per i talenti del settore.",
                sources="Fonti", published="Pubblicato il", read="Leggi", back="Torna all'Attualità",
                more="Altre notizie", months=["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"],
-               datefmt="{d} {m} {y}"),
+               datefmt="{d} {m} {y}",
+               home_h2="Le ultime dal <em>settore</em>", all="Vedi tutta l'attualità"),
 }
 LANG_NAMES = {"es": "Español", "en": "English", "pt": "Português", "fr": "Français", "de": "Deutsch", "it": "Italiano"}
 AUTHOR = {"@type": "Person", "@id": SITE + "/#laura", "name": "Laura Galera San Miguel", "url": SITE + "/"}
@@ -403,6 +409,32 @@ def covers(arts):
         subprocess.run(["node", os.path.join(SRC, "portada.js")], input=json.dumps(todo), text=True, check=True)
 
 
+# ---------- bloque de noticias en la portada de cada idioma ----------
+def home_block(lang, items):
+    c = LANGS[lang]
+    p = os.path.join(ROOT, c["prefix"].lstrip("/"), "index.html")
+    s = open(p, encoding="utf-8").read()
+    s = re.sub(r"\n<!-- ============ ACTUALIDAD ============ -->.*?<!-- /actualidad-home -->\n", "\n", s, flags=re.S)
+    if items:
+        cards = "".join(card(a, lang, "h3") for a in items[:3])
+        block = f"""
+<!-- ============ ACTUALIDAD ============ -->
+<section id="actualidad" class="home-news">
+  <div class="wrap">
+    <div class="home-news-head reveal">
+      <div><span class="label">{c['name']} · {c['scope']}</span><h2>{c['home_h2']}</h2></div>
+      <a class="btn btn-gold" href="{section_path(lang)}">{c['all']} <svg width="18" height="12" viewBox="0 0 18 12" fill="none" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5" stroke="currentColor" stroke-width="1.6"/></svg></a>
+    </div>
+    <div class="news-grid">
+{cards}    </div>
+  </div>
+</section>
+<!-- /actualidad-home -->
+"""
+        s = s.replace("\n<!-- ============ ENFOQUE ============ -->", block + "\n<!-- ============ ENFOQUE ============ -->", 1)
+    open(p, "w", encoding="utf-8").write(s)
+
+
 def main():
     arts = load()
     for lang in LANGS:
@@ -411,6 +443,8 @@ def main():
             build_article(a, [o for o in arts[lang] if o is not a], parts)
         build_index(lang, arts[lang], parts)
     covers(arts)
+    for lang in LANGS:
+        home_block(lang, arts[lang])
     link_everywhere()
     sitemap(arts)
     print("OK:", {l: len(v) for l, v in arts.items()})

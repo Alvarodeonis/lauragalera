@@ -506,3 +506,12 @@
   .news-back a { text-decoration: none; color: var(--brass); }
   .news-body h2, .news-head h1, .news-card h2, .news-card h3 { overflow-wrap: break-word; }
   @media (max-width: 600px) { .news-head h1, .news-body h2, .news-card h2, .news-card h3 { hyphens: manual; -webkit-hyphens: manual; } }
+
+  /* ===== Actualidad en la portada ===== */
+  .home-news { background: var(--ink); color: var(--white); }
+  .home-news .label { color: var(--brass-lt); }
+  .home-news h2 { color: var(--white); }
+  .home-news h2 em { color: var(--brass-lt); }
+  .home-news-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin-bottom: 48px; }
+  .home-news .news-card { border-color: rgba(255,255,255,.08); }
+  .home-news .news-card img { border-bottom: 1px solid rgba(255,255,255,.08); }
