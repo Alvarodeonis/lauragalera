@@ -7,6 +7,11 @@ figure: 1,080 MW
 figure_label: of offshore wind capacity at Inch Cape, Scotland, now sending first power to the grid
 source: offshoreWIND.biz · First power at Scotland's 1.1 GW Inch Cape offshore wind project reaches UK | https://www.offshorewind.biz/2026/12/28/first-power-at-scotlands-11-gw-inch-cape-offshore-wind-project-reaches-uk
 source: Construction Review Online · Hornsea 3 first power: £8.5bn wind farm feeds UK grid | https://constructionreviewonline.com/hornsea-3-first-power-8-5bn-wind-farm-feeds-uk-grid/
+image: /en/news/inch-cape-offshore-wind-first-power/foto.jpg
+image_alt: Yellow transition pieces for the Inch Cape offshore wind farm stored at the Port of Leith, Scotland
+image_credit: Drnoble (Wikimedia Commons)
+image_source: https://commons.wikimedia.org/wiki/File:Components_for_Inch_Cape_Wind_Farm_stored_at_the_Port_of_Leith.jpg
+image_license: CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0
 ---
 <p class="lead">The <strong>Inch Cape offshore wind farm</strong>, 15 km off the Angus coast in Scotland, sent its first electricity to the UK grid on <strong>24 December 2026</strong>. Owned by ESB and Red Rock Renewables, the 1,080 MW project is expected to produce more than 5 TWh a year once fully operational in late 2027.</p>
 

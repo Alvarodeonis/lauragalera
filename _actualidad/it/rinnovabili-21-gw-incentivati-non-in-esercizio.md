@@ -7,6 +7,11 @@ figure: 21 GW
 figure_label: di impianti rinnovabili ammessi agli incentivi ma non ancora in esercizio in Italia
 source: NEWS110 · Rinnovabili in Italia: 21 GW di impianti incentivati ma ancora fermi, il GSE fa il punto | https://www.news110.it/rinnovabili-in-italia-21-gw-di-impianti-incentivati-ma-ancora-fermi-il-gse-fa-il-punto/
 source: QualEnergia · Rinnovabili in Italia: oltre 21 GW già ammessi agli incentivi e non ancora in esercizio | https://www.qualenergia.it/pro/articoli-pro/rinnovabili-italia-21-gw-ammessi-incentivi-non-ancora-esercizio/
+image: /it/attualita/rinnovabili-21-gw-incentivati-non-in-esercizio/foto.jpg
+image_alt: Pannelli dell'impianto fotovoltaico di Mazzarrà Sant'Andrea, in Sicilia
+image_credit: geographyalltheway_photos (Flickr, tramite Wikimedia Commons)
+image_source: https://commons.wikimedia.org/wiki/File:Mazzarr%C3%A0_Sant%27Andrea_photovoltaic_power_station.jpg
+image_license: CC BY 2.0 | https://creativecommons.org/licenses/by/2.0
 ---
 <p class="lead">L'Italia ha un grande portafoglio di rinnovabili che aspetta solo di essere costruito. Secondo l'ultimo monitoraggio del <strong>GSE</strong>, ci sono <strong>oltre 21 GW di impianti ammessi agli incentivi ma non ancora in esercizio</strong>, di cui circa 19 GW fotovoltaici e il resto soprattutto eolico.</p>
 
