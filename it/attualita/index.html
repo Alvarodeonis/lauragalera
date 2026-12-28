@@ -71,7 +71,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/estilos.css?v=15">
+<link rel="stylesheet" href="/estilos.css?v=16">
 </head>
 <body>
 <nav id="nav">
@@ -121,9 +121,10 @@
           cards = document.querySelectorAll("#news-grid .news-card"), empty = document.getElementById("news-empty"), tag = "";
       function norm(s) { return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
       function run() {
-        var t = norm(q.value.trim()), n = 0;
+        var t = norm(q.value).split(/\s+/).filter(Boolean), n = 0;
         cards.forEach(function (c) {
-          var ok = (!tag || c.dataset.tag === tag) && (!t || norm(c.dataset.text).indexOf(t) > -1);
+          var txt = norm(c.dataset.text);
+          var ok = (!tag || c.dataset.tag === tag) && t.every(function (w) { return txt.indexOf(w) > -1; });
           c.hidden = !ok; if (ok) { n++; c.classList.add("in"); }
         });
         empty.hidden = n > 0;
@@ -135,7 +136,7 @@
     });
     </script>
     <div class="news-grid" id="news-grid">
-      <a class="news-card reveal" href="/it/attualita/rinnovabili-21-gw-incentivati-non-in-esercizio/" data-tag="Energie rinnovabili" data-text="rinnovabili in italia: oltre 21 gw incentivati ma non ancora in esercizio secondo il monitoraggio del gse, oltre 21 gw di impianti rinnovabili, circa 19 gw fotovoltaici, sono ammessi agli incentivi ma non ancora in funzione. le cause e cosa significa per il settore. energie rinnovabili">
+      <a class="news-card reveal" href="/it/attualita/rinnovabili-21-gw-incentivati-non-in-esercizio/" data-tag="Energie rinnovabili" data-text="rinnovabili in italia: oltre 21 gw incentivati ma non ancora in esercizio secondo il monitoraggio del gse, oltre 21 gw di impianti rinnovabili, circa 19 gw fotovoltaici, sono ammessi agli incentivi ma non ancora in funzione. le cause e cosa significa per il settore. energie rinnovabili italia grande portafoglio che aspetta solo essere costruito ultimo gse cui fotovoltaici resto soprattutto eolico perché gli fermi ritardi nelle autorizzazioni primo ostacolo difficoltà connessione alla rete sistema deve assorbire molta nuova potenza alcuni casi una pianificazione territoriale adeguata stima parte consistente questa capacità possa entrare funzione nel 2027-2028 passaggio chiave obiettivi decarbonizzazione pniec 2030 soluzioni indicate più rapide maggiore coordinamento tra enti locali gestori industria talenti settore trasformare cantieri due anni richiede squadre oggi mercato italiano fatica trovare direttori costruzione project manager utility-scale ingegneri sottostazioni responsabili permitting sviluppatori con esperienza figure procurement competizione epc utility stessi profili destinata aumentare spesso candidati migliori vanno cercati chi sul scopri nostro approccio come headhunter">
         <img src="/it/attualita/rinnovabili-21-gw-incentivati-non-in-esercizio/foto.jpg" alt="Pannelli dell&#x27;impianto fotovoltaico di Mazzarrà Sant&#x27;Andrea, in Sicilia" width="1200" height="630" loading="lazy">
         <div class="news-card-body">
           <span class="k">Energie rinnovabili · <time datetime="2026-12-28">28 dicembre 2026</time></span>

@@ -18,9 +18,9 @@
   .wrap { width: min(1160px, 100% - 32px); margin-inline: auto; }
   .label { font-size: 12px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--brass); display: flex; align-items: center; gap: 14px; }
   .label::before { content: ""; width: 32px; height: 1px; background: currentColor; }
-  h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -.01em; margin-top: 18px; color: var(--ink); }
+  h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -.01em; margin-top: 12px; color: var(--ink); }
   h2 em { font-style: italic; color: var(--brass); }
-  section { padding: clamp(40px, 5vw, 64px) 0; }
+  section { padding: clamp(32px, 4vw, 48px) 0; }
   .btn { display: inline-flex; align-items: center; gap: 12px; padding: 16px 28px; font-size: 14px; font-weight: 600; letter-spacing: .04em; text-decoration: none; border-radius: 2px; transition: background .25s, color .25s, border-color .25s; }
   .btn svg { transition: transform .25s; }
   .btn:hover svg { transform: translateX(4px); }

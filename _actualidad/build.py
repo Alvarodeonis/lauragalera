@@ -27,7 +27,7 @@ from datetime import date
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "_actualidad")
 SITE = "https://lauragalera.es"
-CSS_VERSION = "15"
+CSS_VERSION = "16"
 
 LANGS = {
     "es": dict(prefix="", section="actualidad", name="Actualidad", home="Inicio", locale="es_ES",
@@ -222,9 +222,21 @@ def head(lang, title, desc, canonical, og_type, image, alternates=None, schema=N
 """
 
 
+def search_text(a):
+    """Texto en el que busca el buscador de la sección: título, resumen, tema,
+    preguntas frecuentes y las palabras del artículo (sin repetir)."""
+    head = " ".join([a["title"], a["description"], a["tag"]] + [q for q, _ in a["faq"]]).lower()
+    plain = html.unescape(re.sub(r"<[^>]+>", " ", a["body"])).lower()
+    seen, words = set(head.split()), []
+    for w in re.findall(r"[\w][\w\-]*[\w]|\w", plain):
+        if len(w) > 2 and w not in seen:
+            seen.add(w); words.append(w)
+    return head + " " + " ".join(words)
+
+
 def card(a, lang, heading="h2"):
     c = LANGS[lang]
-    return f"""      <a class="news-card reveal" href="{a['url']}" data-tag="{esc(a['tag'])}" data-text="{esc((a['title'] + ' ' + a['description'] + ' ' + a['tag']).lower())}">
+    return f"""      <a class="news-card reveal" href="{a['url']}" data-tag="{esc(a['tag'])}" data-text="{esc(search_text(a))}">
         <img src="{a['image']}" alt="{esc(a.get('image_alt') or a['title'])}" width="1200" height="630" loading="lazy">
         <div class="news-card-body">
           <span class="k">{esc(a['tag'])} · <time datetime="{a['date']}">{fmt_date(lang, a['date'])}</time></span>
@@ -358,9 +370,10 @@ def filters(lang, items):
           cards = document.querySelectorAll("#news-grid .news-card"), empty = document.getElementById("news-empty"), tag = "";
       function norm(s) {{ return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }}
       function run() {{
-        var t = norm(q.value.trim()), n = 0;
+        var t = norm(q.value).split(/\s+/).filter(Boolean), n = 0;
         cards.forEach(function (c) {{
-          var ok = (!tag || c.dataset.tag === tag) && (!t || norm(c.dataset.text).indexOf(t) > -1);
+          var txt = norm(c.dataset.text);
+          var ok = (!tag || c.dataset.tag === tag) && t.every(function (w) {{ return txt.indexOf(w) > -1; }});
           c.hidden = !ok; if (ok) {{ n++; c.classList.add("in"); }}
         }});
         empty.hidden = n > 0;
