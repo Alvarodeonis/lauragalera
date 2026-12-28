@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>News · Laura Galera San Miguel</title>
+  <link>https://lauragalera.es/en/news/</link>
+  <description>News and analysis on energy, renewables and industry worldwide, and what they mean for hiring executives and engineers.</description>
+  <language>en</language>
+  <item>
+    <title>Global battery storage is now ten times bigger than in 2022</title>
+    <link>https://lauragalera.es/en/news/global-battery-storage-ten-times-2022/</link>
+    <guid>https://lauragalera.es/en/news/global-battery-storage-ten-times-2022/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+    <description>The world is set to end 2026 with around 428 GW of battery storage, up from 43 GW in 2022. What the boom means for energy companies and the talent they need.</description>
+  </item>
+  <item>
+    <title>Scotland&#x27;s 1.1 GW Inch Cape offshore wind farm delivers first power</title>
+    <link>https://lauragalera.es/en/news/inch-cape-offshore-wind-first-power/</link>
+    <guid>https://lauragalera.es/en/news/inch-cape-offshore-wind-first-power/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Inch Cape, a 1,080 MW offshore wind farm off the Angus coast, sent its first power to the UK grid on 24 December using 15 MW Vestas turbines.</description>
+  </item>
+</channel>
+</rss>
