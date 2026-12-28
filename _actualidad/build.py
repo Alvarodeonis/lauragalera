@@ -39,7 +39,8 @@ LANGS = {
                sources="Fuentes", published="Publicado el", read="Leer", back="Volver a Actualidad",
                more="Más actualidad", months=["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
                datefmt="{d} de {m} de {y}",
-               home_h2="Lo último del <em>sector</em>", all="Ver toda la actualidad"),
+               home_h2="Lo último del <em>sector</em>", all="Ver toda la actualidad",
+               toc="En este artículo", faqh="Preguntas frecuentes", minread="min de lectura", updatedl="Actualizado el"),
     "en": dict(prefix="/en", section="news", name="News", home="Home", locale="en_GB",
                template="en/industrial-headhunter", scope="World",
                h1="Energy and industry <em>news</em>",
@@ -49,7 +50,8 @@ LANGS = {
                sources="Sources", published="Published", read="Read", back="Back to News",
                more="More news", months=["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
                datefmt="{d} {m} {y}",
-               home_h2="Latest from the <em>sector</em>", all="See all news"),
+               home_h2="Latest from the <em>sector</em>", all="See all news",
+               toc="In this article", faqh="Frequently asked questions", minread="min read", updatedl="Updated"),
     "pt": dict(prefix="/pt", section="atualidade", name="Atualidade", home="Início", locale="pt_PT",
                template="pt/headhunter-industria", scope="Portugal",
                h1="Atualidade do <em>setor</em>",
@@ -59,7 +61,8 @@ LANGS = {
                sources="Fontes", published="Publicado a", read="Ler", back="Voltar à Atualidade",
                more="Mais atualidade", months=["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"],
                datefmt="{d} de {m} de {y}",
-               home_h2="O mais recente do <em>setor</em>", all="Ver toda a atualidade"),
+               home_h2="O mais recente do <em>setor</em>", all="Ver toda a atualidade",
+               toc="Neste artigo", faqh="Perguntas frequentes", minread="min de leitura", updatedl="Atualizado a"),
     "fr": dict(prefix="/fr", section="actualites", name="Actualités", home="Accueil", locale="fr_FR",
                template="fr/chasseur-de-tetes-industrie", scope="France",
                h1="Actualités du <em>secteur</em>",
@@ -69,7 +72,8 @@ LANGS = {
                sources="Sources", published="Publié le", read="Lire", back="Retour aux actualités",
                more="Plus d'actualités", months=["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"],
                datefmt="{d} {m} {y}",
-               home_h2="Les dernières nouvelles <em>du secteur</em>", all="Voir toutes les actualités"),
+               home_h2="Les dernières nouvelles <em>du secteur</em>", all="Voir toutes les actualités",
+               toc="Dans cet article", faqh="Questions fréquentes", minread="min de lecture", updatedl="Mis à jour le"),
     "de": dict(prefix="/de", section="aktuelles", name="Aktuelles", home="Startseite", locale="de_DE",
                template="de/headhunter-industrie", scope="Deutschland",
                h1="Aktuelles aus der <em>Branche</em>",
@@ -79,7 +83,8 @@ LANGS = {
                sources="Quellen", published="Veröffentlicht am", read="Lesen", back="Zurück zu Aktuelles",
                more="Weitere Nachrichten", months=["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"],
                datefmt="{d}. {m} {y}",
-               home_h2="Neues aus der <em>Branche</em>", all="Alle Nachrichten ansehen"),
+               home_h2="Neues aus der <em>Branche</em>", all="Alle Nachrichten ansehen",
+               toc="In diesem Artikel", faqh="Häufige Fragen", minread="Min. Lesezeit", updatedl="Aktualisiert am"),
     "it": dict(prefix="/it", section="attualita", name="Attualità", home="Home", locale="it_IT",
                template="it/headhunter-industria", scope="Italia",
                h1="Attualità del <em>settore</em>",
@@ -89,7 +94,8 @@ LANGS = {
                sources="Fonti", published="Pubblicato il", read="Leggi", back="Torna all'Attualità",
                more="Altre notizie", months=["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"],
                datefmt="{d} {m} {y}",
-               home_h2="Le ultime dal <em>settore</em>", all="Vedi tutta l'attualità"),
+               home_h2="Le ultime dal <em>settore</em>", all="Vedi tutta l'attualità",
+               toc="In questo articolo", faqh="Domande frequenti", minread="min di lettura", updatedl="Aggiornato il"),
 }
 LANG_NAMES = {"es": "Español", "en": "English", "pt": "Português", "fr": "Français", "de": "Deutsch", "it": "Italiano"}
 AUTHOR = {"@type": "Person", "@id": SITE + "/#laura", "name": "Laura Galera San Miguel", "url": SITE + "/"}
@@ -115,7 +121,7 @@ def parse(path):
     m = re.match(r"---\n(.*?)\n---\n(.*)", raw, re.S)
     if not m:
         sys.exit(f"Sin cabecera: {path}")
-    meta, body = {"sources": []}, m.group(2).strip()
+    meta, body = {"sources": [], "faq": []}, m.group(2).strip()
     for line in m.group(1).splitlines():
         if not line.strip():
             continue
@@ -126,6 +132,9 @@ def parse(path):
         if k == "source":
             t, u = v.rsplit("|", 1)
             meta["sources"].append((t.strip(), u.strip()))
+        elif k == "faq":
+            q, a = v.split("|", 1)
+            meta["faq"].append((q.strip(), a.strip()))
         else:
             meta[k] = v
     for k in ("title", "description", "date", "tag", "figure", "figure_label"):
@@ -235,6 +244,23 @@ def build_article(a, others, parts):
          "image": [SITE + a["image"]], "mainEntityOfPage": SITE + a["url"],
          "articleSection": a["tag"], "author": AUTHOR, "publisher": AUTHOR,
          "citation": [u for _, u in a["sources"]]}]}
+    body, toc = add_ids(a["body"])
+    words = len(re.sub("<[^>]+>", " ", body).split())
+    minutes = max(1, round(words / 220))
+    toc_html = ""
+    if len(toc) >= 3:
+        toc_html = f'<nav class="news-toc" aria-label="{c["toc"]}"><b>{c["toc"]}</b><ol>' + "".join(
+            f'<li><a href="#{i}">{t}</a></li>' for i, t in toc) + "</ol></nav>"
+    faq_html = ""
+    if a["faq"]:
+        faq_html = f'<section class="news-faq" id="preguntas-frecuentes"><h2>{c["faqh"]}</h2><div class="faq">' + "".join(
+            f"<details><summary>{esc(q)}</summary><p>{esc(ans)}</p></details>" for q, ans in a["faq"]) + "</div></section>"
+        schema["@graph"].append({"@type": "FAQPage", "inLanguage": lang, "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in a["faq"]]})
+    schema["@graph"][1]["wordCount"] = words
+    upd = ""
+    if a.get("updated") and a["updated"] != a["date"]:
+        upd = f' · {c["updatedl"]} <time datetime="{a["updated"]}">{fmt_date(lang, a["updated"])}</time>'
     src = "".join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}</a></li>' for t, u in a["sources"])
     credit = f'<figcaption>{esc(a["image_credit"])}</figcaption>' if a.get("image_credit") else ""
     more = ""
@@ -248,7 +274,7 @@ def build_article(a, others, parts):
   </div>
 </section>
 """
-    out = head(lang, f"{a['title']} | Laura Galera", a["description"], a["url"], "article", a["image"], schema=schema)
+    out = head(lang, a.get("seo_title") or f"{a['title']} | Laura Galera", a["description"], a["url"], "article", a["image"], schema=schema)
     out += nav + f"""
 
 <article class="news-article">
@@ -256,11 +282,13 @@ def build_article(a, others, parts):
     <div class="crumbs" role="navigation" aria-label="Breadcrumb"><a href="{home}">{c['home']}</a><span>/</span><a href="{section_path(lang)}">{c['name']}</a></div>
     <span class="label">{esc(a['tag'])}</span>
     <h1>{esc(a['title'])}</h1>
-    <p class="news-meta">{c['published']} <time datetime="{a['date']}">{fmt_date(lang, a['date'])}</time></p>
+    <p class="news-meta">{c['published']} <time datetime="{a['date']}">{fmt_date(lang, a['date'])}</time>{upd} · {minutes} {c['minread']}</p>
   </header>
   <figure class="wrap news-cover"><img src="{a['image']}" alt="{esc(a['figure'])} {esc(a['figure_label'])}" width="1200" height="630" fetchpriority="high">{credit}</figure>
   <div class="wrap news-body">
-{a['body']}
+{toc_html}
+{body}
+{faq_html}
     <aside class="news-sources">
       <h2>{c['sources']}</h2>
       <ul>{src}</ul>
@@ -274,6 +302,26 @@ def build_article(a, others, parts):
 {footer}
 """
     write(a["url"] + "index.html", out)
+
+
+def slugify(t):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", re.sub("<[^>]+>", "", t)).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")[:60]
+
+
+def add_ids(body):
+    toc = []
+    def rep(m):
+        attrs, text = m.group(1), m.group(2)
+        if "id=" in attrs:
+            i = re.search(r'id="([^"]+)"', attrs).group(1)
+        else:
+            i = slugify(text)
+            attrs = f' id="{i}"' + attrs
+        toc.append((i, re.sub("<[^>]+>", "", text)))
+        return f"<h2{attrs}>{text}</h2>"
+    return re.sub(r"<h2([^>]*)>(.*?)</h2>", rep, body), toc
 
 
 def build_index(lang, items, parts):
