@@ -6,6 +6,11 @@ tag: Industrie
 figure: 1–7 %
 figure_label: Anteil erneuerbarer Energien am Energieverbrauch von Shell, Thyssenkrupp und BASF im Jahr 2025
 source: CORRECTIV · Deutschlands Industrie hinkt bei der Energiewende trotz Milliardensubventionen hinterher | https://correctiv.org/aktuelles/wirtschaft/2026/12/10/deutschlands-industrie-hinkt-bei-der-energiewende-trotz-milliardensubventionen-hinterher/
+image: /de/aktuelles/industrie-energiewende-basf-thyssenkrupp-shell/foto.jpg
+image_alt: BASF-Werk in Ludwigshafen am Rheinufer mit Kraftwerksschornsteinen
+image_credit: thomas (Wikimedia Commons)
+image_source: https://commons.wikimedia.org/wiki/File:BASF_-_Ludwigshafen_-_Rheinufer_001.jpg
+image_license: CC BY-SA 2.0 | https://creativecommons.org/licenses/by-sa/2.0
 ---
 <p class="lead">Die deutsche Schwerindustrie steht im Zentrum der Energiewende, kommt aber langsamer voran als geplant. Eine Recherche von <strong>CORRECTIV</strong> hat die Nachhaltigkeits- und Geschäftsberichte von BASF, Thyssenkrupp und Shell für die Jahre 2021 bis 2025 ausgewertet. Ergebnis: Der Anteil erneuerbarer Energien am Energieverbrauch lag 2025 bei <strong>rund 1 Prozent bei Shell und Thyssenkrupp und bei 7 Prozent bei BASF</strong>.</p>
 
