@@ -77,7 +77,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/estilos.css?v=15">
+<link rel="stylesheet" href="/estilos.css?v=16">
 </head>
 <body>
 <nav id="nav">
@@ -127,9 +127,10 @@
           cards = document.querySelectorAll("#news-grid .news-card"), empty = document.getElementById("news-empty"), tag = "";
       function norm(s) { return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
       function run() {
-        var t = norm(q.value.trim()), n = 0;
+        var t = norm(q.value).split(/\s+/).filter(Boolean), n = 0;
         cards.forEach(function (c) {
-          var ok = (!tag || c.dataset.tag === tag) && (!t || norm(c.dataset.text).indexOf(t) > -1);
+          var txt = norm(c.dataset.text);
+          var ok = (!tag || c.dataset.tag === tag) && t.every(function (w) { return txt.indexOf(w) > -1; });
           c.hidden = !ok; if (ok) { n++; c.classList.add("in"); }
         });
         empty.hidden = n > 0;
@@ -141,7 +142,7 @@
     });
     </script>
     <div class="news-grid" id="news-grid">
-      <a class="news-card reveal" href="/en/news/global-battery-storage-ten-times-2022/" data-tag="Energy storage" data-text="global battery storage is now ten times bigger than in 2022 the world is set to end 2026 with around 428 gw of battery storage, up from 43 gw in 2022. what the boom means for energy companies and the talent they need. energy storage">
+      <a class="news-card reveal" href="/en/news/global-battery-storage-ten-times-2022/" data-tag="Energy storage" data-text="global battery storage is now ten times bigger than in 2022 the world is set to end 2026 with around 428 gw of battery storage, up from 43 gw in 2022. what the boom means for energy companies and the talent they need. energy storage has become fastest-growing part power system iea data put capacity according bloombergnef 188 will have been added alone taking total roughly year-end tenfold increase about four years longer cheaper projects 200 worldwide 2030 average discharge duration risen hours three ago nearly batteries are moving fast grid services into shifting solar output evening already overtaken pumped hydro installed lfp lithium iron phosphate chemistry accounts almost nine new installations catl byd together hold more half market where china holds close 144 2025 institute followed united states europe germany italy lead spain latecomer tripled its connected but just 324 against pipeline that grows outruns pool developers utilities epc contractors competing same bess engineers connection electronics specialists construction managers experience trading structured finance profiles many them employed not looking often sit another country why executive search sector increasingly cross-border">
         <img src="/en/news/global-battery-storage-ten-times-2022/foto.jpg" alt="Rows of battery containers at the Reid Gardner grid-scale battery energy storage system in Nevada" width="1200" height="630" loading="lazy">
         <div class="news-card-body">
           <span class="k">Energy storage · <time datetime="2026-12-28">28 December 2026</time></span>
@@ -150,7 +151,7 @@
           <span class="go">Read →</span>
         </div>
       </a>
-      <a class="news-card reveal" href="/en/news/inch-cape-offshore-wind-first-power/" data-tag="Offshore wind" data-text="scotland&#x27;s 1.1 gw inch cape offshore wind farm delivers first power inch cape, a 1,080 mw offshore wind farm off the angus coast, sent its first power to the uk grid on 24 december using 15 mw vestas turbines. offshore wind">
+      <a class="news-card reveal" href="/en/news/inch-cape-offshore-wind-first-power/" data-tag="Offshore wind" data-text="scotland&#x27;s 1.1 gw inch cape offshore wind farm delivers first power inch cape, a 1,080 mw offshore wind farm off the angus coast, sent its first power to the uk grid on 24 december using 15 mw vestas turbines. offshore wind coast scotland electricity 2026 owned esb and red rock renewables 080 project expected produce more than twh year once fully operational late 2027 numbers v236-15 turbines which developer says are largest operating export cable new substation former cockenzie station site east lothian coal plant now reused for renewable installation cadeler jack-up vessel mover working out port dundee part wave large north sea projects reaching this winter alongside ørsted hornsea norfolk delivered what means talent each these moves from construction into decades operation that shift changes profiles demand operations maintenance managers engineers marine coordinators asset same time pipelines growing well beyond companies behind them look northern europe people who have already scale see how approach energy executive search">
         <img src="/en/news/inch-cape-offshore-wind-first-power/foto.jpg" alt="Yellow transition pieces for the Inch Cape offshore wind farm stored at the Port of Leith, Scotland" width="1200" height="630" loading="lazy">
         <div class="news-card-body">
           <span class="k">Offshore wind · <time datetime="2026-12-28">28 December 2026</time></span>
