@@ -7,6 +7,11 @@ figure: 10
 figure_label: prioridades urgentes de la ingeniería española, con la industrialización en primer lugar
 source: Infobae / Europa Press · Los ingenieros reclaman más técnicos cerca de los ministros y un pacto de Estado por las infraestructuras | https://www.infobae.com/america/agencias/2026/12/25/los-ingenieros-reclaman-mas-tecnicos-cerca-de-los-ministros-y-un-pacto-de-estado-por-las-infraestructuras-en-espana/
 
+image: /actualidad/ingenieros-reclaman-industrializacion-y-pacto-infraestructuras/foto.jpg
+image_alt: Línea de producción automatizada en una fábrica de luminarias LED en Navarra
+image_credit: Borges Gracián (Wikimedia Commons)
+image_source: https://commons.wikimedia.org/wiki/File:Proceso_de_producci%C3%B3n_de_luminarias_LED_ATP.jpg
+image_license: CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0
 ---
 <p class="lead">Con un nuevo Gobierno todavía por formar, la ingeniería española ha puesto sus deberes sobre la mesa. La presidenta del <strong>Instituto de la Ingeniería de España (IIE)</strong>, María Cruz Díaz Álvarez, ha reclamado en una entrevista con Europa Press que los técnicos estén más cerca de quien tome las decisiones, porque hoy están «muy alejados de la toma de decisiones salvo honrosas excepciones».</p>
 

@@ -7,6 +7,11 @@ figure: 21,3%
 figure_label: de la electricidad de España en 2026 salió de la fotovoltaica
 source: Review Energy · Red Eléctrica: España cierra 2026 con la fotovoltaica al frente del mix | https://www.review-energy.com/solar/espana-cierra-2026-con-la-fotovoltaica-al-frente-del-mix-electrico-y-un-55-6-de-generacion-renovable
 source: El Periódico de la Energía · Informe DBK de Informa sobre potencia eólica y solar | https://elperiodicodelaenergia.com/la-potencia-eolica-y-solar-de-espana-rozara-los-93-000-mw-al-cierre-de-2026-y-confirma-la-ralentizacion-de-su-crecimiento
+image: /actualidad/fotovoltaica-lidera-mix-electrico-2026/foto.jpg
+image_alt: Campo de paneles solares de la planta fotovoltaica de Frechilla de Almazán, en Soria
+image_credit: Diego Delso (Wikimedia Commons)
+image_source: https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_fotovolt%C3%A1ica_en_Frechilla_de_Almaz%C3%A1n,_Soria,_Espa%C3%B1a,_2015-12-29,_DD_76.JPG
+image_license: CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0
 ---
 <p class="lead">2026 será recordado como el año en que el sol adelantó al viento. Según el avance de Red Eléctrica con datos hasta el 17 de diciembre, la <strong>solar fotovoltaica produjo casi 61 TWh, el 21,3% de la electricidad generada en España</strong>, y se convierte por primera vez en la primera tecnología del sistema, por delante de la eólica (20,5%).</p>
 

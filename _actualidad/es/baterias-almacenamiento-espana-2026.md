@@ -7,6 +7,11 @@ figure: 324 MW
 figure_label: de baterías conectadas en España, el triple que en 2025
 source: El Periódico de la Energía · AleaSoft: España triplica la potencia instalada en baterías en 2026 | https://elperiodicodelaenergia.com/espana-triplica-la-potencia-instalada-en-baterias-en-2026-y-encara-el-reto-de-ejecutar-nuevos-proyectos
 source: El Independiente · El mundo almacena en baterías diez veces más energía que en 2022 | https://www.elindependiente.com/economia/2026/12/23/el-mundo-almacena-en-baterias-diez-veces-mas-energia-que-en-2022/
+image: /actualidad/baterias-almacenamiento-espana-2026/foto.jpg
+image_alt: Contenedores de baterías de un sistema de almacenamiento conectado a la red junto a una central eléctrica
+image_credit: Simon Mannweiler (Wikimedia Commons)
+image_source: https://commons.wikimedia.org/wiki/File:Gro%C3%9Fbatteriespeicher_Kraftwerk_Weiher_(2016)_01.jpg
+image_license: CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0
 ---
 <p class="lead">El almacenamiento con baterías ha despegado en España, aunque desde muy abajo. Según Red Eléctrica, el país tiene <strong>324 MW de baterías conectadas a la red, el triple que los 96 MW de 2025</strong>. La distancia con lo que viene es enorme: hay 48,8 GW solicitados, de los que 34,3 GW ya tienen permiso de acceso a la red y otros 14,6 GW están en tramitación.</p>
 
