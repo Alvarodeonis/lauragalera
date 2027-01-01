@@ -333,7 +333,7 @@
   <!-- actualidad -->
   <url>
     <loc>https://lauragalera.es/actualidad/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://lauragalera.es/actualidad/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lauragalera.es/en/news/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://lauragalera.es/pt/atualidade/"/>
@@ -341,6 +341,10 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://lauragalera.es/de/aktuelles/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://lauragalera.es/it/attualita/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lauragalera.es/actualidad/"/>
+  </url>
+  <url>
+    <loc>https://lauragalera.es/actualidad/autoconsumo-solar-espana-2026/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://lauragalera.es/actualidad/hidrogeno-verde-espana-2026/</loc>
@@ -360,7 +364,7 @@
   </url>
   <url>
     <loc>https://lauragalera.es/en/news/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://lauragalera.es/actualidad/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lauragalera.es/en/news/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://lauragalera.es/pt/atualidade/"/>
@@ -368,6 +372,10 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://lauragalera.es/de/aktuelles/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://lauragalera.es/it/attualita/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lauragalera.es/actualidad/"/>
+  </url>
+  <url>
+    <loc>https://lauragalera.es/en/news/small-modular-reactors-2026/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://lauragalera.es/en/news/data-centre-electricity-demand/</loc>
@@ -383,7 +391,7 @@
   </url>
   <url>
     <loc>https://lauragalera.es/pt/atualidade/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://lauragalera.es/actualidad/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lauragalera.es/en/news/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://lauragalera.es/pt/atualidade/"/>
@@ -391,6 +399,10 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://lauragalera.es/de/aktuelles/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://lauragalera.es/it/attualita/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lauragalera.es/actualidad/"/>
+  </url>
+  <url>
+    <loc>https://lauragalera.es/pt/atualidade/litio-portugal-mina-do-barroso/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://lauragalera.es/pt/atualidade/tarifas-eletricidade-2027/</loc>
@@ -402,7 +414,7 @@
   </url>
   <url>
     <loc>https://lauragalera.es/fr/actualites/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://lauragalera.es/actualidad/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lauragalera.es/en/news/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://lauragalera.es/pt/atualidade/"/>
@@ -410,6 +422,10 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://lauragalera.es/de/aktuelles/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://lauragalera.es/it/attualita/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lauragalera.es/actualidad/"/>
+  </url>
+  <url>
+    <loc>https://lauragalera.es/fr/actualites/prix-electricite-fevrier-2027/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://lauragalera.es/fr/actualites/eolien-en-mer-ao10/</loc>
@@ -421,7 +437,7 @@
   </url>
   <url>
     <loc>https://lauragalera.es/de/aktuelles/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://lauragalera.es/actualidad/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lauragalera.es/en/news/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://lauragalera.es/pt/atualidade/"/>
@@ -429,6 +445,10 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://lauragalera.es/de/aktuelles/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://lauragalera.es/it/attualita/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lauragalera.es/actualidad/"/>
+  </url>
+  <url>
+    <loc>https://lauragalera.es/de/aktuelles/einspeiseverguetung-2027-eeg-photovoltaik/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://lauragalera.es/de/aktuelles/windenergie-an-land-ausbau-2026/</loc>
@@ -440,7 +460,7 @@
   </url>
   <url>
     <loc>https://lauragalera.es/it/attualita/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://lauragalera.es/actualidad/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lauragalera.es/en/news/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://lauragalera.es/pt/atualidade/"/>
@@ -448,6 +468,10 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://lauragalera.es/de/aktuelles/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://lauragalera.es/it/attualita/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lauragalera.es/actualidad/"/>
+  </url>
+  <url>
+    <loc>https://lauragalera.es/it/attualita/fotovoltaico-italia-2026/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://lauragalera.es/it/attualita/nucleare-italia-legge-delega/</loc>
